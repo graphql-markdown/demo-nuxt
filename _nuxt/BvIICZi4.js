@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Cr as e,Pn as t,Q as n,Wn as r,Xn as i,bn as a,g as o,wt as s,xn as c}from"#entry";import{t as l}from"./dQO3kgCq.js";var u={__name:`UIcon`,props:{name:{type:null,required:!0},mode:{type:String,required:!1},size:{type:[String,Number],required:!1},customize:{type:[Function,Boolean,null],required:!1}},setup(u){let d=n(s(u,`mode`,`size`,`customize`));return(n,s)=>typeof u.name==`string`?(r(),a(e(l),t({key:0,name:u.name},e(d)),null,16,[`name`])):e(o)(u.name)?c(``,!0):(r(),a(i(u.name),{key:1}))}};export{u as t};
