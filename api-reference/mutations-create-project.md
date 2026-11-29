@@ -1,9 +1,6 @@
 # createProject
 
-
-
 Create a project and assign its initial owner.
-
 
 ```graphql
 createProject(
@@ -11,22 +8,17 @@ createProject(
 ): Project!
 ```
 
-
 ### Arguments
 
-#### `createProject.input` · [`CreateProjectInput!`](./inputs-create-project-input.md) **non-null** **input** 
+#### `createProject.input` · [`CreateProjectInput!`](./inputs-create-project-input.md) **non-null** **input**
+
 The project attributes to create.
-
-
-
 
 ### Type
 
-#### [`Project`](./objects-project.md) **object** 
+#### [`Project`](./objects-project.md) **object**
+
 A unit of work tracked in the workspace.
-
-
-
 
 ### Example Response
 
@@ -46,8 +38,6 @@ A unit of work tracked in the workspace.
 }
 ```
 
-
-
 ### Example Variables
 
 ```json
@@ -60,10 +50,7 @@ A unit of work tracked in the workspace.
 }
 ```
 
-
-
 ### Example
-
 
 ```graphql
 mutation CreateProject($input: CreateProjectInput!) {

@@ -1,9 +1,6 @@
 # createFolder
 
-
-
 Create a virtual folder in the workspace.
-
 
 ```graphql
 createFolder(
@@ -12,26 +9,21 @@ createFolder(
 ): Folder!
 ```
 
-
 ### Arguments
 
-#### `createFolder.name` · [`String!`](./scalars-string.md) **non-null** **scalar** 
+#### `createFolder.name` · [`String!`](./scalars-string.md) **non-null** **scalar**
+
 The name of the new folder.
 
+#### `createFolder.parentId` · [`ID`](./scalars-id.md) **scalar**
 
-#### `createFolder.parentId` · [`ID`](./scalars-id.md) **scalar** 
 The optional parent folder identifier.
-
-
-
 
 ### Type
 
-#### [`Folder`](./objects-folder.md) **object** 
+#### [`Folder`](./objects-folder.md) **object**
+
 A virtual folder used to organize workspace resources.
-
-
-
 
 ### Example Response
 
@@ -46,8 +38,6 @@ A virtual folder used to organize workspace resources.
 }
 ```
 
-
-
 ### Example Variables
 
 ```json
@@ -57,10 +47,7 @@ A virtual folder used to organize workspace resources.
 }
 ```
 
-
-
 ### Example
-
 
 ```graphql
 mutation CreateFolder($name: String!, $parentId: ID) {

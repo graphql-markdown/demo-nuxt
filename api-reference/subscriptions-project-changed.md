@@ -1,9 +1,6 @@
 # projectChanged
 
-
-
 Receive an event whenever a project changes in the workspace.
-
 
 ```graphql
 projectChanged(
@@ -12,26 +9,21 @@ projectChanged(
 ): ProjectEvent!
 ```
 
-
 ### Arguments
 
-#### `projectChanged.projectId` · [`ID`](./scalars-id.md) **scalar** 
+#### `projectChanged.projectId` · [`ID`](./scalars-id.md) **scalar**
+
 Limit events to a single project.
 
+#### `projectChanged.types` · [`[ProjectEventType!]`](./enums-project-event-type.md) **list** **enum**
 
-#### `projectChanged.types` · [`[ProjectEventType!]`](./enums-project-event-type.md) **list** **enum** 
 Limit events to these change kinds.
-
-
-
 
 ### Type
 
-#### [`ProjectEvent`](./objects-project-event.md) **object** 
+#### [`ProjectEvent`](./objects-project-event.md) **object**
+
 A change delivered to subscribers watching a project.
-
-
-
 
 ### Example Response
 
@@ -54,8 +46,6 @@ A change delivered to subscribers watching a project.
 }
 ```
 
-
-
 ### Example Variables
 
 ```json
@@ -65,10 +55,7 @@ A change delivered to subscribers watching a project.
 }
 ```
 
-
-
 ### Example
-
 
 ```graphql
 subscription WatchProject($projectId: ID, $types: [ProjectEventType!]) {

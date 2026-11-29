@@ -1,9 +1,6 @@
 # folders
 
-
-
 List folders available in the current workspace.
-
 
 ```graphql
 folders(
@@ -12,26 +9,21 @@ folders(
 ): [Folder!]!
 ```
 
-
 ### Arguments
 
-#### `folders.limit` · [`Int`](./scalars-int.md) **scalar** 
+#### `folders.limit` · [`Int`](./scalars-int.md) **scalar**
+
 Maximum number of folders to return.
 
+#### `folders.offset` · [`Int`](./scalars-int.md) **scalar**
 
-#### `folders.offset` · [`Int`](./scalars-int.md) **scalar** 
 Number of folders to skip before returning results.
-
-
-
 
 ### Type
 
-#### [`Folder`](./objects-folder.md) **object** 
+#### [`Folder`](./objects-folder.md) **object**
+
 A virtual folder used to organize workspace resources.
-
-
-
 
 ### Example Response
 
@@ -68,10 +60,7 @@ A virtual folder used to organize workspace resources.
 }
 ```
 
-
-
 ### Example
-
 
 ```graphql
 query ListFolders {

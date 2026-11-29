@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Dn as e,Ln as t,Q as n,Un as r,_r as i,dn as a,g as o,mn as s,pn as c}from"#entry";import{t as l}from"./D--oo_kt.js";var u={__name:`UIcon`,props:{name:{type:null,required:!0},mode:{type:String,required:!1},size:{type:[String,Number],required:!1},customize:{type:[Function,Boolean,null],required:!1}},setup(u){let d=u,f=n(a(()=>({mode:d.mode,size:d.size,customize:d.customize})));return(n,a)=>typeof u.name==`string`?(t(),c(i(l),e({key:0,name:u.name},i(f)),null,16,[`name`])):i(o)(u.name)?s(``,!0):(t(),c(r(u.name),{key:1}))}};export{u as t};

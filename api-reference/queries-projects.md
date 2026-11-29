@@ -1,9 +1,6 @@
 # projects
 
-
-
 List projects, optionally filtered by lifecycle status.
-
 
 ```graphql
 projects(
@@ -12,26 +9,21 @@ projects(
 ): ProjectConnection!
 ```
 
-
 ### Arguments
 
-#### `projects.status` · [`ProjectStatus`](./enums-project-status.md) **enum** 
+#### `projects.status` · [`ProjectStatus`](./enums-project-status.md) **enum**
+
 Limit results to projects in this lifecycle stage.
 
+#### `projects.limit` · [`Int`](./scalars-int.md) **scalar**
 
-#### `projects.limit` · [`Int`](./scalars-int.md) **scalar** 
 Maximum number of projects to return. Defaults to 20.
-
-
-
 
 ### Type
 
-#### [`ProjectConnection`](./objects-project-connection.md) **object** 
+#### [`ProjectConnection`](./objects-project-connection.md) **object**
+
 A paginated project result set.
-
-
-
 
 ### Example Response
 
@@ -59,8 +51,6 @@ A paginated project result set.
 }
 ```
 
-
-
 ### Example Variables
 
 ```json
@@ -69,10 +59,7 @@ A paginated project result set.
 }
 ```
 
-
-
 ### Example
-
 
 ```graphql
 query ListActiveProjects($status: ProjectStatus) {

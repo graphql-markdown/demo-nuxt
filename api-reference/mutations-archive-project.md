@@ -1,9 +1,6 @@
 # archiveProject
 
-
-
 Archive a project that is no longer active.
-
 
 ```graphql
 archiveProject(
@@ -11,22 +8,17 @@ archiveProject(
 ): Project!
 ```
 
-
 ### Arguments
 
-#### `archiveProject.id` · [`ID!`](./scalars-id.md) **non-null** **scalar** 
+#### `archiveProject.id` · [`ID!`](./scalars-id.md) **non-null** **scalar**
+
 The unique identifier of the project to archive.
-
-
-
 
 ### Type
 
-#### [`Project`](./objects-project.md) **object** 
+#### [`Project`](./objects-project.md) **object**
+
 A unit of work tracked in the workspace.
-
-
-
 
 ### Example Response
 
@@ -43,8 +35,6 @@ A unit of work tracked in the workspace.
 }
 ```
 
-
-
 ### Example Variables
 
 ```json
@@ -53,10 +43,7 @@ A unit of work tracked in the workspace.
 }
 ```
 
-
-
 ### Example
-
 
 ```graphql
 mutation ArchiveProject($id: ID!) {
