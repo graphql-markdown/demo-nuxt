@@ -19,12 +19,12 @@
     "@nuxt/content": "^3.17.0",
     "@nuxt/ui": "^4.13.1",
     "better-sqlite3": "^13.2.0",
-    "nuxt": "^4.7.0",
+    "nuxt": "^4.7.1",
     "sharp": "^0.35.5",
     "shiki": "^4.6.0",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.46",
-    "vue-router": "^5.5.1"
+    "vue-router": "^5.6.0"
   },
   "devDependencies": {
     "@argos-ci/playwright": "^7.10.2",
