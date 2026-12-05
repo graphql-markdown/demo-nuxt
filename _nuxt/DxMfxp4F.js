@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Hn as e,Jn as t,Mn as n,Q as r,Sr as i,g as a,gn as o,vn as s,yn as c}from"#entry";import{t as l}from"./zBaLnATA.js";var u={__name:`UIcon`,props:{name:{type:null,required:!0},mode:{type:String,required:!1},size:{type:[String,Number],required:!1},customize:{type:[Function,Boolean,null],required:!1}},setup(u){let d=u,f=r(o(()=>({mode:d.mode,size:d.size,customize:d.customize})));return(r,o)=>typeof u.name==`string`?(e(),s(i(l),n({key:0,name:u.name},i(f)),null,16,[`name`])):i(a)(u.name)?c(``,!0):(e(),s(t(u.name),{key:1}))}};export{u as t};
