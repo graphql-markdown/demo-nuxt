@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Cr as e,Hn as t,Kn as n,Nt as r,Sr as i,X as a,gn as o,i as s,l as c,or as l,vn as u}from"#entry";var d={base:`w-full max-w-(--ui-container) mx-auto px-4 sm:px-6 lg:px-8`},f={__name:`UContainer`,props:{as:{type:null,required:!1},class:{type:null,required:!1},ui:{type:Object,required:!1}},setup(f){let p=c(`container`,f),m=r(),h=o(()=>s({extend:d,...m.ui?.container||{}}));return(r,o)=>(t(),u(i(a),{as:i(p).as,class:e(h.value({class:[i(p).ui?.base,i(p).class]}))},{default:l(()=>[n(r.$slots,`default`)]),_:3},8,[`as`,`class`]))}};export{f as t};
