@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@graphql-markdown/formatters':
-        specifier: ^1.4.0
-        version: 1.4.0(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
+        specifier: ^1.4.1
+        version: 1.4.1(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
       '@graphql-markdown/nuxt-theme':
-        specifier: ^0.3.2
-        version: 0.3.2(2f744ca4f5a209b31fa34fbc4b3edcf1)
+        specifier: ^0.3.3
+        version: 0.3.3(5579de1b3f6e6cf2e19a84af60687012)
       '@graphql-markdown/printer-legacy':
-        specifier: ^1.21.2
-        version: 1.21.2(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
+        specifier: ^1.21.3
+        version: 1.21.3(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
       '@nuxt/content':
         specifier: ^3.17.0
         version: 3.17.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.160.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(magic-string@1.4.5)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(rollup@4.68.8)(supports-color@10.2.2)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
@@ -33,8 +33,8 @@ importers:
         specifier: ^0.35.6
         version: 0.35.6(@types/node@26.6.11)
       shiki:
-        specifier: ^4.6.0
-        version: 4.6.0
+        specifier: ^4.6.1
+        version: 4.6.1
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -46,20 +46,20 @@ importers:
         version: 5.6.1(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.46(typescript@5.9.3))
     devDependencies:
       '@argos-ci/playwright':
-        specifier: ^8.0.1
-        version: 8.0.1(@types/node@26.6.11)(supports-color@10.2.2)
+        specifier: ^8.0.3
+        version: 8.0.3(@types/node@26.6.11)(supports-color@10.2.2)
       '@graphql-markdown/cli':
-        specifier: ^1.3.2
-        version: 1.3.2(@graphql-markdown/helpers@1.2.8(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1))(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.1)(typescript@5.9.3)
+        specifier: ^1.3.3
+        version: 1.3.3(@graphql-markdown/helpers@1.2.9(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2))(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.2)(typescript@5.9.3)
       '@graphql-markdown/graphql':
-        specifier: ^1.4.1
-        version: 1.4.1(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
+        specifier: ^1.4.2
+        version: 1.4.2(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
       '@graphql-tools/url-loader':
         specifier: ^10.0.10
         version: 10.0.10(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)
       '@iconify-json/lucide':
-        specifier: ^1.2.163
-        version: 1.2.163
+        specifier: ^1.2.165
+        version: 1.2.165
       '@playwright/test':
         specifier: ^1.65.2
         version: 1.65.2
@@ -73,8 +73,8 @@ importers:
         specifier: ^6.0.0
         version: 6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)
       prettier:
-        specifier: ^3.10.1
-        version: 3.10.1
+        specifier: ^3.10.2
+        version: 3.10.2
       serve:
         specifier: ^14.2.8
         version: 14.2.8(supports-color@10.2.2)
@@ -94,20 +94,20 @@ packages:
     peerDependencies:
       '@types/json-schema': ^7.0.15
 
-  '@argos-ci/api-client@0.39.0':
-    resolution: {integrity: sha512-cqWPr3enHrilTigFQr4yRkuag9PX6IFumbZn8hpzTqYhc7POpG88fzArvyj46QkEGlf2eFYErIG3C5SgOlwoug==}
+  '@argos-ci/api-client@0.40.0':
+    resolution: {integrity: sha512-CbYSRdVvmH9jWaSR8clRWP1fogm3S+qMzJLRG8DOwuBb0YaTBiioRQtrao/XAKlDKHhL12tkTss/NIul2DqPtQ==}
     engines: {node: '>=22.0.0'}
 
   '@argos-ci/browser@6.6.1':
     resolution: {integrity: sha512-duIrTsl7FM3tQsh8IqSkfr5+DBXoODOHC8l4sv7s1Vp1BgjfNcF1xI6meDap6avZpG2oUCiJAb10rZCqUWlKsQ==}
     engines: {node: '>=22.0.0'}
 
-  '@argos-ci/core@7.0.1':
-    resolution: {integrity: sha512-Muktad96xRjrgVEWhHjzNkH8felp3WHaG95CvGpz+8ohmEhDpHAd39y8ZxkdmnabDxmDzrVwUGmCcz3q4y/q7w==}
+  '@argos-ci/core@7.1.1':
+    resolution: {integrity: sha512-YHNqAdC9l+eGMY2qhuoiQfX5iXH+tE0e952XjW5yg9moAZghyZZswa5G231/V8KtM0WbyAFGH8hzutzLAhFCVg==}
     engines: {node: '>=22.0.0'}
 
-  '@argos-ci/playwright@8.0.1':
-    resolution: {integrity: sha512-bRNhaf2nvi3eH1mBFoT2z7WXLlrnMdjsH/NjUFE5NE6KhhJSjcDdvBRfRzhsIqBwD5/TwqDY949cOouIGWD71g==}
+  '@argos-ci/playwright@8.0.3':
+    resolution: {integrity: sha512-4zs29hrvb+rmxt3dduLEEIAaZxbL/U24gT5T7BwH4LR4Xo9FXX4FGgERdNivSgnzNQnxpZKDQ2cpfXYK29GVZQ==}
     engines: {node: '>=22.0.0'}
 
   '@argos-ci/util@5.0.0':
@@ -256,16 +256,8 @@ packages:
     resolution: {integrity: sha512-CuNiSqg7+e1cO/GjffyMOm5Tt2jUF9CWHHnvQ/UkqvtkGfHdgwEC0wpmq7fkN3gxwpRnrAN0WzO3vREKmNolMQ==}
     engines: {node: '>=18'}
 
-  '@clack/core@1.5.1':
-    resolution: {integrity: sha512-iHTrHA8MtVuLl2TfZySmcKv1qO2PoyC9Z7pfSDozEuV5vtY3/wcOPKJXlqJ5Oq2Cx5DDGQGAMVx6HZfRRoVEbQ==}
-    engines: {node: '>= 20.12.0'}
-
   '@clack/core@1.6.0':
     resolution: {integrity: sha512-4GZynIB2IIe431odxesswvWTCP6orvqd6e2b07b3VFWBQRqUqIHc/EPIZwFoKS692QBp+ooPuXKaJV8g4kXuYA==}
-    engines: {node: '>= 20.12.0'}
-
-  '@clack/prompts@1.8.1':
-    resolution: {integrity: sha512-dlT1m5e/0yUL0kRNcQn7yGLVThkgbB0Ga/1AmfDDC/8ik6AIiSf2QLQO2zPYvefsHP0aFgxO93cVLCCfDp7kzQ==}
     engines: {node: '>= 20.12.0'}
 
   '@clack/prompts@1.9.0':
@@ -487,17 +479,17 @@ packages:
     resolution: {integrity: sha512-jEzp7y+2vuSrGhtd8rURSPgPEqOEO4STV8NrWKGnUtSfMqZfiWuMAbBR1ZZGJOVepbAxpeXxdY+j+Nfs43BGLQ==}
     engines: {node: '>=22.15.0'}
 
-  '@graphql-markdown/cli@1.3.2':
-    resolution: {integrity: sha512-CplbOPNFLueTNH+13zL3c2u+f5/0m2MvbEMpC4OBblaK+GBP0RugerklK/CbH/JOksiGM4v/lE6m+zM9ZcGjpw==}
+  '@graphql-markdown/cli@1.3.3':
+    resolution: {integrity: sha512-M/xW8WEPg1dKAqYKPXK3VPc65gvsSgMyIwNFKvX2RFlgJ7ryYXD2DtDFmWqwveVQ89TVu0YALLLoPC7vuHc2ww==}
     engines: {node: '>=22.18.0'}
     hasBin: true
 
-  '@graphql-markdown/core@1.28.2':
-    resolution: {integrity: sha512-8/44Tz+gwP9XF/cpEDfKnGyklUda1sSadkbraHx7Vk6rL7wRA+Uphymg6vF4hN2Sd/etp0Mh/MwkOUoCTC6BDg==}
+  '@graphql-markdown/core@1.28.3':
+    resolution: {integrity: sha512-ux7O6+e0gTEEPcCZhH97JZmDZ4i7rGId/1rsVsTSUqt1+C1jNjUYFQ9NI9MdtzON7QsD/7l1ilI+nMq1ODAhSA==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
-      '@graphql-markdown/diff': ^1.1.27
-      '@graphql-markdown/helpers': ^1.2.8
+      '@graphql-markdown/diff': ^1.1.28
+      '@graphql-markdown/helpers': ^1.2.9
       graphql: ^16.0.0 || ^17.0.0
       graphql-config: ^5.1.8 || ^6.0.0
     peerDependenciesMeta:
@@ -508,12 +500,12 @@ packages:
       graphql-config:
         optional: true
 
-  '@graphql-markdown/formatters@1.4.0':
-    resolution: {integrity: sha512-zbWrr+h8/DKVb9lRWMsKpuuzWgAYnospNobP+mBu86seG4i2HEv7VC+2ZqoZwRB70shKO6qxcn2pqw2jDB8lsw==}
+  '@graphql-markdown/formatters@1.4.1':
+    resolution: {integrity: sha512-UhHz0pf/0vXZ6zOpEHGcHasOVJHg0gBgnGG+EFQ3o4c3/Q9VgpZzGAwPfcuPgWL/eRs/cB8yN5RuDo9tvRck2Q==}
     engines: {node: '>=22.18.0'}
 
-  '@graphql-markdown/graphql@1.4.1':
-    resolution: {integrity: sha512-bg5/RmcwosbjMXRhdOb4vTVy1+vK2HU15RrLWXbiD9+FEwaDCMkIvdflJhvX/0wqtw9Ha+ihxlLgJzAyz2zygA==}
+  '@graphql-markdown/graphql@1.4.2':
+    resolution: {integrity: sha512-ilgb+vbQNO0H6eV12OxeoRS8/jcDhDBPM/qHKceIWH2fzKAjsCFFhlqtVFoy4Rd9r0pdtgxSqztmO2p9eq7COw==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -522,35 +514,35 @@ packages:
       graphql-config:
         optional: true
 
-  '@graphql-markdown/helpers@1.2.8':
-    resolution: {integrity: sha512-rlqtXCEOnOCPlk8w7cXHBjTQacWKk8oSHbrPf9KGjqjLp+vQGVLP6V0KbvDBsWd1qIN9rvoYFjdUOeHAjqoXJw==}
+  '@graphql-markdown/helpers@1.2.9':
+    resolution: {integrity: sha512-dvA+jh9upIMVeF9DFh0bjHuErxpI3Env2xd+U57sWImXncq5zPs2OcFOZ0AC/wXBJFYqM7OaqZ/zPCBc2DgjSg==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
 
-  '@graphql-markdown/logger@1.1.7':
-    resolution: {integrity: sha512-H+97zKNDV6HF7wpgf2vV5efmz+B3U4gZ1zTPBnca0zi5cLPnK/vg5LCrQSF3c4MJ8Ushgm+2+Svm5T1MHXxE3Q==}
+  '@graphql-markdown/logger@1.1.8':
+    resolution: {integrity: sha512-0J0gmLmWIzdHngVdQEeOW/imdHQf3rTd2Bkjn4ODrSdgoyaFs2JzHcbwgbjamVZ9ysslW7xPBCiSz6rHwb1HEA==}
     engines: {node: '>=22.18.0'}
 
-  '@graphql-markdown/nuxt-theme@0.3.2':
-    resolution: {integrity: sha512-gReHNVJLXqHuhNWGB9dqybVz2av4XEFMpDPihMIQgA6OPtZtP0g6iT38Rbv7SMpHLm6NRpq18/Ycb4N2cKEDeA==}
+  '@graphql-markdown/nuxt-theme@0.3.3':
+    resolution: {integrity: sha512-VgFb47a6GhHyzCKxPNkAzGplAHA09RfQscrF/Z+m5TnjkYB61o/u7lya03GiKji4T45jmsBDdMRtnSWHdb3Q3Q==}
     engines: {node: '>=22.18.0'}
     hasBin: true
 
-  '@graphql-markdown/printer-legacy@1.21.2':
-    resolution: {integrity: sha512-UgKq0khlWsOA81xm0t1eZEeJ8JgP/fKfPmgS3KgsTEDeqHW0HYEpLblV3L6Igkj9Uv+pPudKnEdTwdV88SOugQ==}
+  '@graphql-markdown/printer-legacy@1.21.3':
+    resolution: {integrity: sha512-mKsTUVO0vsgRvfOqFlCuDBxlg2SbvhQV47IlaD+FvG8kDqQKWGJr0UytKsGnLINLK7uDBRmPnbv6hyCyj3BMEA==}
     engines: {node: '>=22.18.0'}
 
-  '@graphql-markdown/telemetry@0.2.3':
-    resolution: {integrity: sha512-LqvZaRcF5AJ1hMhF4QS20pfVgOGZfvW8X/jDa3S15WHYclDxY4pp4dZVb8Wqn97kVW9UKiCF5sUstJ/5bhc67w==}
+  '@graphql-markdown/telemetry@0.2.4':
+    resolution: {integrity: sha512-NtXr0yThwUNpKnPljk5MDD6mvc0A1wmvADSFcb2YbjonMvx5dEglSk/aXUlX9pQvILOS6MKdb9s4TcD1m9c57A==}
     engines: {node: '>=22.18.0'}
 
-  '@graphql-markdown/types@1.19.0':
-    resolution: {integrity: sha512-EfNo7ObTLDjS0RTP+fRSh+4VXuVsb4qDHsjqj0GDM1NdrCD2EQUwENrZlqey4e+CSfAT1O4SuV1sJvUPENuE3w==}
+  '@graphql-markdown/types@1.19.1':
+    resolution: {integrity: sha512-ZiKvF6FPqmJ0lZEb3IyP1lqlWK1GpM5O17KjGqmsZPvrWpTClIoq+PWGYKk5kew/FXBOnxajwAv45ta7jWjwSw==}
     engines: {node: '>=22.18.0'}
 
-  '@graphql-markdown/utils@1.14.5':
-    resolution: {integrity: sha512-mLOCeylRM39+Q92f/6TdqQdHTosd5vadWauTUxjZ7BNMP+aigzZ7ZlWeKIBDNQIhSBHv+VgOoQGOtzyNFZokoQ==}
+  '@graphql-markdown/utils@1.14.6':
+    resolution: {integrity: sha512-cQ+pyBZF0LxWQSD8j6fYKFnCDuSkoZ+Mem/G/hzNEkjY7Pz9ZabjfIZB/7Jw598ob8c+rlYMS4MCWAsDk4l1pg==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       prettier: 3.9.10
@@ -648,12 +640,6 @@ packages:
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
 
-  '@graphql-tools/schema@11.0.8':
-    resolution: {integrity: sha512-+LZYd+TpWUg/2CqvpJtSKA4O1CX5rMNv0ZUsUd4uGNPD07Q1Eq+/QDaZdXfP7vIm6K/mkiXt25mWc7zao3Mb7g==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
   '@graphql-tools/url-loader@10.0.10':
     resolution: {integrity: sha512-EMmnRgQqtPilAKG91NinPf3lNHYuWkhcxznpZdM75SkY7kLuupLLDdUJivXpb3kmSRuMaKiIQkTulivOXcIKow==}
     engines: {node: '>=22.18.0'}
@@ -683,8 +669,8 @@ packages:
     peerDependencies:
       graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
-  '@iconify-json/lucide@1.2.163':
-    resolution: {integrity: sha512-IWq7TAZTCWF5W7h4ijLCJVAiZhGyYovQoRLjIwmUYPbrwb1NLtf0N938YkVLeqvm/+EgNEj/z0RBGrMzA+ZvCw==}
+  '@iconify-json/lucide@1.2.165':
+    resolution: {integrity: sha512-S0nKm59gQlAkDFmda2PTUMWJG+QytmeEUULwhlGKTCxdm4Q8S9/bnNN9GF26GR253h/u5RUEWaYkR0WclW3AcA==}
 
   '@iconify/collections@1.0.769':
     resolution: {integrity: sha512-NReVg/aSN7A4VHdqYVpp7a9VptVX1WhB68wt6ZGPA4mQs3YZM2eEGNHwUF0FHBArKA7XdmNE6wcvKoqF3JZcuw==}
@@ -1735,24 +1721,44 @@ packages:
     resolution: {integrity: sha512-bfd4OKgvoyXYiYmMRuleA656P4V7M/Du9lcTl38Ngm6KszMj7bq4J1IGZwSYR4c95Tv5UQALtYNWUwaI9UT3xw==}
     engines: {node: '>=20'}
 
+  '@shikijs/core@4.6.1':
+    resolution: {integrity: sha512-uYEPnOiM5pR40dS6J1GpG3iL36M3VW884FTArGwI9rDqo9rYcEVyHhNHxiXVh/z0K3kcUC/m3cBVlQtzGCO/Ig==}
+    engines: {node: '>=20'}
+
   '@shikijs/engine-javascript@4.6.0':
     resolution: {integrity: sha512-K0oqxFoL+kEMdz89mHLFO15Tsbv3kFZ6WR1cXZKMvLSc+oqaM00A6pyga1qSeXB22dP0tTiSApRcGBaKWsEccg==}
     engines: {node: '>=20'}
 
-  '@shikijs/engine-oniguruma@4.6.0':
-    resolution: {integrity: sha512-aggd6Q7SuJOXNnsUbfG2XesxBJKBMAw/PDTUo9PyRjMaaJJ2dNrI+q0C+25ARXAK9yLHAlwxc9oRT2u68YKZ7w==}
+  '@shikijs/engine-javascript@4.6.1':
+    resolution: {integrity: sha512-d7Vncc6tOchNie/VwtPpGZwQkG3JObZssJW0Hx9/0aPYYxmYCHznV5nwr8UkYOIDqBcPgAluLQyVlvPnJCSpaQ==}
+    engines: {node: '>=20'}
+
+  '@shikijs/engine-oniguruma@4.6.1':
+    resolution: {integrity: sha512-wunjYWBE9BPCWoGzS/kKFBJ9u0sX1a9nnxngZVXqvkF4/VwYwNmeBGxGKh329jNW6Y1U1B5mNyySedWVMPIPbA==}
     engines: {node: '>=20'}
 
   '@shikijs/langs@4.6.0':
     resolution: {integrity: sha512-1yMEX3oCVV54LUq/ovfpRkDQoYDkcvjSWFFa/YLUDMiSoRzMi2uxLJYbv41ahT8Lu9lFMaa7hecd3Q39trqUyg==}
     engines: {node: '>=20'}
 
+  '@shikijs/langs@4.6.1':
+    resolution: {integrity: sha512-i03/MF+GCF4BlafJuojpJEcq6oDXNSRJ3BECJbts/C+s/EZG7m/T76RVxzOZloiKgxLyEt4pmfOvXgl2fJno7Q==}
+    engines: {node: '>=20'}
+
   '@shikijs/primitive@4.6.0':
     resolution: {integrity: sha512-c54+TQEo9ToqgfL/AU8FpjnV09+GA9Oa7M5ROkkXteZfp5XzpAJGXjjvZQFQioJOwm/w/6Z3lIzQstAkl8coag==}
     engines: {node: '>=20'}
 
+  '@shikijs/primitive@4.6.1':
+    resolution: {integrity: sha512-iOKuil68JfiDNmdbPojpOCv0tuznlJVy2vQJv5RBrREw7mpQIedcvzMLjk+kWoHzIor80Xqq2BEv30QFnhc4fQ==}
+    engines: {node: '>=20'}
+
   '@shikijs/themes@4.6.0':
     resolution: {integrity: sha512-qHAVAs80RiGD+IRuH9G+JPDOEc9A/kHsng4EzCUCwB9bLzW6Z0y9WETh2YyCcADJBmfrIaJ1Jp7KBNP6FHkgtQ==}
+    engines: {node: '>=20'}
+
+  '@shikijs/themes@4.6.1':
+    resolution: {integrity: sha512-o2HwYlLvvxmVug8UGrCTrMhgRhNSya393fgH5gZR2KKthhAUCmTHmUdME/qIGtSKlmWCtyoi8CCTjtpFEdTJJA==}
     engines: {node: '>=20'}
 
   '@shikijs/transformers@4.6.0':
@@ -1761,6 +1767,10 @@ packages:
 
   '@shikijs/types@4.6.0':
     resolution: {integrity: sha512-+ENG1adsKt/X7cRYw1Nl7BEpBmPOjmQ7bR/eGmHuMlT8gtOFf3KEi5l31DJYyAWhW6Y6bjP1plU7FmaxWGENFw==}
+    engines: {node: '>=20'}
+
+  '@shikijs/types@4.6.1':
+    resolution: {integrity: sha512-0YTw9HSOBrPd+z8JzPr/z5HUWd8MqDDnud3zPtovcjtn+qxdEr03eWNRIN63PFDPZHfWeDEsi1J8r15LuENaPA==}
     engines: {node: '>=20'}
 
   '@shikijs/vscode-textmate@10.1.0':
@@ -4423,8 +4433,8 @@ packages:
       rolldown:
         optional: true
 
-  p-retry@8.0.1:
-    resolution: {integrity: sha512-NAigyu8hfvJe7MsS18mnc4is0MZtau3QMdBklaJKK23oBQb6occO3UPM3vHmTckW8KhfyjMZaUOqdTFEYliHgg==}
+  p-retry@9.0.0:
+    resolution: {integrity: sha512-HuEats8gYn/UUYa5uyveyQGv75mQmwdFtuMgnZlS12dj/7bdnJSO6keaTjgcZUhvkANTj5EO3lACUmV3xmgj0Q==}
     engines: {node: '>=22'}
 
   package-manager-detector@1.9.0:
@@ -4551,8 +4561,8 @@ packages:
     resolution: {integrity: sha512-C+y9x90UElAddDZmV4qOx9W53B61PO7cIqWz2dQsWlwswuq4mr8NEwytdGKboYbQlGZ3awrkTeNvcZiZNHnQ8A==}
     engines: {node: '>=20'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -4878,8 +4888,8 @@ packages:
     resolution: {integrity: sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q==}
     engines: {node: '>= 0.4'}
 
-  shiki@4.6.0:
-    resolution: {integrity: sha512-imjLsVHgPuWhvpU3P+zOekvMYqnel7QmKsFC4Sn0fCuAvaaalBsxwKEsrU8Ko5BdFnZA6Go/8a0RzahS634UgA==}
+  shiki@4.6.1:
+    resolution: {integrity: sha512-5DTMpgkOtBExDcBueXJZ/KcJ9CJtmrlg43cRn/5NMpAHqVfArgwFWatKpG4aJw48t3lv+/8edZ/i/ieYpzaIRA==}
     engines: {node: '>=20'}
 
   signal-exit@4.1.0:
@@ -4895,9 +4905,6 @@ packages:
   sirv@3.0.2:
     resolution: {integrity: sha512-2wcC/oGxHis/BoHkkPwldgiPSYcpZK3JU28WoMVv55yHJgcZ8rlXvuG9iZggz+sU1d4bRgIGASwyWqjxu3FM0g==}
     engines: {node: '>=18'}
-
-  sisteransi@1.0.5:
-    resolution: {integrity: sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==}
 
   sisteransi@2.0.1:
     resolution: {integrity: sha512-Xeg0ma58PRiVJnAZKotI4Re8LKcjRIvle3ynYviPguyb7NVYgMqnhCf0zQxxkKj26vxL0ZPsC9cicDyRDeZbwA==}
@@ -5818,35 +5825,35 @@ snapshots:
       '@types/json-schema': 7.0.15
       js-yaml: 4.3.2
 
-  '@argos-ci/api-client@0.39.0(supports-color@10.2.2)':
+  '@argos-ci/api-client@0.40.0(supports-color@10.2.2)':
     dependencies:
       debug: 4.4.3(supports-color@10.2.2)
       openapi-fetch: 0.17.0
-      p-retry: 8.0.1
+      p-retry: 9.0.0
     transitivePeerDependencies:
       - supports-color
 
   '@argos-ci/browser@6.6.1': {}
 
-  '@argos-ci/core@7.0.1(@types/node@26.6.11)(supports-color@10.2.2)':
+  '@argos-ci/core@7.1.1(@types/node@26.6.11)(supports-color@10.2.2)':
     dependencies:
-      '@argos-ci/api-client': 0.39.0(supports-color@10.2.2)
+      '@argos-ci/api-client': 0.40.0(supports-color@10.2.2)
       '@argos-ci/util': 5.0.0
       convict: 6.2.5
       debug: 4.4.3(supports-color@10.2.2)
       fast-glob: 3.3.3
       mime-types: 3.0.2
-      p-retry: 8.0.1
+      p-retry: 9.0.0
       sharp: 0.35.6(@types/node@26.6.11)
       tmp: 0.2.7
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
 
-  '@argos-ci/playwright@8.0.1(@types/node@26.6.11)(supports-color@10.2.2)':
+  '@argos-ci/playwright@8.0.3(@types/node@26.6.11)(supports-color@10.2.2)':
     dependencies:
       '@argos-ci/browser': 6.6.1
-      '@argos-ci/core': 7.0.1(@types/node@26.6.11)(supports-color@10.2.2)
+      '@argos-ci/core': 7.1.1(@types/node@26.6.11)(supports-color@10.2.2)
       '@argos-ci/util': 5.0.0
       chalk: 6.0.1
       debug: 4.4.3(supports-color@10.2.2)
@@ -6045,23 +6052,11 @@ snapshots:
     dependencies:
       fontkitten: 1.0.3
 
-  '@clack/core@1.5.1':
-    dependencies:
-      fast-wrap-ansi: 0.2.2
-      sisteransi: 1.0.5
-
   '@clack/core@1.6.0':
     dependencies:
       fast-string-width: 3.0.2
       fast-wrap-ansi: 0.2.2
       sisteransi: 2.0.1
-
-  '@clack/prompts@1.8.1':
-    dependencies:
-      '@clack/core': 1.5.1
-      fast-string-width: 3.0.2
-      fast-wrap-ansi: 0.2.2
-      sisteransi: 1.0.5
 
   '@clack/prompts@1.9.0':
     dependencies:
@@ -6237,12 +6232,12 @@ snapshots:
 
   '@graphql-hive/signal@3.0.0': {}
 
-  '@graphql-markdown/cli@1.3.2(@graphql-markdown/helpers@1.2.8(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1))(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.1)(typescript@5.9.3)':
+  '@graphql-markdown/cli@1.3.3(@graphql-markdown/helpers@1.2.9(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2))(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.2)(typescript@5.9.3)':
     dependencies:
-      '@graphql-markdown/core': 1.28.2(@graphql-markdown/helpers@1.2.8(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1))(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
-      '@graphql-markdown/logger': 1.1.7(prettier@3.10.1)
-      '@graphql-markdown/telemetry': 0.2.3
-      '@graphql-markdown/types': 1.19.0
+      '@graphql-markdown/core': 1.28.3(@graphql-markdown/helpers@1.2.9(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2))(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
+      '@graphql-markdown/logger': 1.1.8(prettier@3.10.2)
+      '@graphql-markdown/telemetry': 0.2.4
+      '@graphql-markdown/types': 1.19.1
       commander: 15.0.0
       graphql-config: 6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)
     transitivePeerDependencies:
@@ -6258,37 +6253,37 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@graphql-markdown/core@1.28.2(@graphql-markdown/helpers@1.2.8(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1))(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)':
+  '@graphql-markdown/core@1.28.3(@graphql-markdown/helpers@1.2.9(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2))(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)':
     dependencies:
       '@fastify/deepmerge': 3.2.4
-      '@graphql-markdown/graphql': 1.4.1(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
-      '@graphql-markdown/logger': 1.1.7(prettier@3.10.1)
-      '@graphql-markdown/printer-legacy': 1.21.2(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
-      '@graphql-markdown/telemetry': 0.2.3
-      '@graphql-markdown/types': 1.19.0
-      '@graphql-markdown/utils': 1.14.5(prettier@3.10.1)
+      '@graphql-markdown/graphql': 1.4.2(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
+      '@graphql-markdown/logger': 1.1.8(prettier@3.10.2)
+      '@graphql-markdown/printer-legacy': 1.21.3(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
+      '@graphql-markdown/telemetry': 0.2.4
+      '@graphql-markdown/types': 1.19.1
+      '@graphql-markdown/utils': 1.14.6(prettier@3.10.2)
       graphql: 17.1.0
     optionalDependencies:
-      '@graphql-markdown/helpers': 1.2.8(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
+      '@graphql-markdown/helpers': 1.2.9(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
       graphql-config: 6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)
     transitivePeerDependencies:
       - prettier
 
-  '@graphql-markdown/formatters@1.4.0(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)':
+  '@graphql-markdown/formatters@1.4.1(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)':
     dependencies:
-      '@graphql-markdown/helpers': 1.2.8(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
-      '@graphql-markdown/logger': 1.1.7(prettier@3.10.1)
-      '@graphql-markdown/types': 1.19.0
-      '@graphql-markdown/utils': 1.14.5(prettier@3.10.1)
+      '@graphql-markdown/helpers': 1.2.9(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
+      '@graphql-markdown/logger': 1.1.8(prettier@3.10.2)
+      '@graphql-markdown/types': 1.19.1
+      '@graphql-markdown/utils': 1.14.6(prettier@3.10.2)
     transitivePeerDependencies:
       - graphql
       - graphql-config
       - prettier
 
-  '@graphql-markdown/graphql@1.4.1(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)':
+  '@graphql-markdown/graphql@1.4.2(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)':
     dependencies:
-      '@graphql-markdown/types': 1.19.0
-      '@graphql-markdown/utils': 1.14.5(prettier@3.10.1)
+      '@graphql-markdown/types': 1.19.1
+      '@graphql-markdown/utils': 1.14.6(prettier@3.10.2)
       '@graphql-tools/load': 9.1.2(graphql@17.1.0)
       graphql: 17.1.0
     optionalDependencies:
@@ -6296,34 +6291,34 @@ snapshots:
     transitivePeerDependencies:
       - prettier
 
-  '@graphql-markdown/helpers@1.2.8(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)':
+  '@graphql-markdown/helpers@1.2.9(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)':
     dependencies:
-      '@graphql-markdown/graphql': 1.4.1(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
-      '@graphql-markdown/types': 1.19.0
-      '@graphql-markdown/utils': 1.14.5(prettier@3.10.1)
+      '@graphql-markdown/graphql': 1.4.2(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
+      '@graphql-markdown/types': 1.19.1
+      '@graphql-markdown/utils': 1.14.6(prettier@3.10.2)
       graphql: 17.1.0
     transitivePeerDependencies:
       - graphql-config
       - prettier
 
-  '@graphql-markdown/logger@1.1.7(prettier@3.10.1)':
+  '@graphql-markdown/logger@1.1.8(prettier@3.10.2)':
     dependencies:
-      '@graphql-markdown/types': 1.19.0
-      '@graphql-markdown/utils': 1.14.5(prettier@3.10.1)
+      '@graphql-markdown/types': 1.19.1
+      '@graphql-markdown/utils': 1.14.6(prettier@3.10.2)
     transitivePeerDependencies:
       - prettier
 
-  '@graphql-markdown/nuxt-theme@0.3.2(2f744ca4f5a209b31fa34fbc4b3edcf1)':
+  '@graphql-markdown/nuxt-theme@0.3.3(5579de1b3f6e6cf2e19a84af60687012)':
     dependencies:
-      '@clack/prompts': 1.8.1
-      '@graphql-markdown/cli': 1.3.2(@graphql-markdown/helpers@1.2.8(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1))(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.1)(typescript@5.9.3)
-      '@graphql-markdown/formatters': 1.4.0(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
-      '@graphql-markdown/utils': 1.14.5(prettier@3.10.1)
+      '@clack/prompts': 1.9.0
+      '@graphql-markdown/cli': 1.3.3(@graphql-markdown/helpers@1.2.9(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2))(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.2)(typescript@5.9.3)
+      '@graphql-markdown/formatters': 1.4.1(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
+      '@graphql-markdown/utils': 1.14.6(prettier@3.10.2)
       '@nuxt/content': 3.17.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.160.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(magic-string@1.4.5)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(rollup@4.68.8)(supports-color@10.2.2)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
+      '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
       '@nuxt/ui': 4.13.1(7d0ddf6e6c3624ad0ace6cd060fb1aa1)
       consola: 3.4.2
-      shiki: 4.6.0
+      shiki: 4.6.1
       tailwindcss: 4.3.5
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -6441,32 +6436,32 @@ snapshots:
       - yup
       - zod
 
-  '@graphql-markdown/printer-legacy@1.21.2(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)':
+  '@graphql-markdown/printer-legacy@1.21.3(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)':
     dependencies:
-      '@graphql-markdown/formatters': 1.4.0(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
-      '@graphql-markdown/graphql': 1.4.1(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.1)
-      '@graphql-markdown/types': 1.19.0
-      '@graphql-markdown/utils': 1.14.5(prettier@3.10.1)
+      '@graphql-markdown/formatters': 1.4.1(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
+      '@graphql-markdown/graphql': 1.4.2(graphql-config@6.0.0(@types/node@26.6.11)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3))(graphql@17.1.0)(prettier@3.10.2)
+      '@graphql-markdown/types': 1.19.1
+      '@graphql-markdown/utils': 1.14.6(prettier@3.10.2)
     transitivePeerDependencies:
       - graphql
       - graphql-config
       - prettier
 
-  '@graphql-markdown/telemetry@0.2.3':
+  '@graphql-markdown/telemetry@0.2.4':
     dependencies:
-      '@graphql-markdown/types': 1.19.0
+      '@graphql-markdown/types': 1.19.1
 
-  '@graphql-markdown/types@1.19.0':
+  '@graphql-markdown/types@1.19.1':
     dependencies:
       '@graphql-tools/load': 9.1.2(graphql@17.1.0)
       '@graphql-tools/utils': 13.2.3(graphql@17.1.0)
       graphql: 17.1.0
 
-  '@graphql-markdown/utils@1.14.5(prettier@3.10.1)':
+  '@graphql-markdown/utils@1.14.6(prettier@3.10.2)':
     dependencies:
-      '@graphql-markdown/types': 1.19.0
+      '@graphql-markdown/types': 1.19.1
     optionalDependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
 
   '@graphql-tools/batch-execute@11.0.0(graphql@17.1.0)':
     dependencies:
@@ -6580,10 +6575,10 @@ snapshots:
 
   '@graphql-tools/load@9.1.2(graphql@17.1.0)':
     dependencies:
-      '@graphql-tools/schema': 11.0.8(graphql@17.1.0)
-      '@graphql-tools/utils': 13.2.2(graphql@17.1.0)
+      '@graphql-tools/schema': 11.0.10(graphql@17.1.0)
+      '@graphql-tools/utils': 13.2.3(graphql@17.1.0)
       graphql: 17.1.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@graphql-tools/merge@10.0.10(graphql@17.1.0)':
     dependencies:
@@ -6600,13 +6595,6 @@ snapshots:
   '@graphql-tools/schema@11.0.10(graphql@17.1.0)':
     dependencies:
       '@graphql-tools/merge': 10.0.10(graphql@17.1.0)
-      '@graphql-tools/utils': 13.2.3(graphql@17.1.0)
-      graphql: 17.1.0
-      tslib: 2.9.1
-
-  '@graphql-tools/schema@11.0.8(graphql@17.1.0)':
-    dependencies:
-      '@graphql-tools/merge': 10.0.8(graphql@17.1.0)
       '@graphql-tools/utils': 13.2.3(graphql@17.1.0)
       graphql: 17.1.0
       tslib: 2.9.1
@@ -6660,7 +6648,7 @@ snapshots:
     dependencies:
       graphql: 17.1.0
 
-  '@iconify-json/lucide@1.2.163':
+  '@iconify-json/lucide@1.2.165':
     dependencies:
       '@iconify/types': 2.0.0
 
@@ -6924,7 +6912,7 @@ snapshots:
       pkg-types: 2.4.0
       remark-mdc: 3.11.1(supports-color@10.2.2)
       scule: 1.3.0
-      shiki: 4.6.0
+      shiki: 4.6.1
       slugify: 1.6.9
       socket.io-client: 4.8.4(supports-color@10.2.2)
       std-env: 4.3.0
@@ -6983,9 +6971,9 @@ snapshots:
       - unplugin
     optional: true
 
-  '@nuxt/devtools-kit@4.2.1(@nuxt/kit@4.7.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(nitropack@2.14.0(acorn@8.19.0)(better-sqlite3@13.2.0)(ioredis@5.11.1(supports-color@10.2.2))(oxc-parser@0.154.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
+  '@nuxt/devtools-kit@4.2.1(@nuxt/kit@4.7.1(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(nitropack@2.14.0(acorn@8.19.0)(better-sqlite3@13.2.0)(ioredis@5.11.1(supports-color@10.2.2))(oxc-parser@0.154.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
-      '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
+      '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
       nostics: 1.4.0
       tinyexec: 1.4.0
       vite: 8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
@@ -7085,7 +7073,7 @@ snapshots:
 
   '@nuxt/fonts@1.2.0(@nuxt/schema@4.7.0)(cac@7.0.1)(confbox@0.3.2)(db0@0.3.4(better-sqlite3@13.2.0))(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(jiti@2.7.0)(lightningcss@1.33.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(postcss@8.5.34)(rolldown@1.3.4)(rollup@4.68.8)(srvx@1.0.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
-      '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
+      '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
       defu: 6.1.7
       devframe: 1.4.0(cac@7.0.1)(srvx@1.0.8)
       exsolve: 1.2.0
@@ -7153,8 +7141,8 @@ snapshots:
       '@iconify/types': 2.0.0
       '@iconify/utils': 3.1.7
       '@iconify/vue': 5.0.5(vue@3.5.46(typescript@5.9.3))
-      '@nuxt/devtools-kit': 4.2.1(@nuxt/kit@4.7.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(nitropack@2.14.0(acorn@8.19.0)(better-sqlite3@13.2.0)(ioredis@5.11.1(supports-color@10.2.2))(oxc-parser@0.154.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
+      '@nuxt/devtools-kit': 4.2.1(@nuxt/kit@4.7.1(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(nitropack@2.14.0(acorn@8.19.0)(better-sqlite3@13.2.0)(ioredis@5.11.1(supports-color@10.2.2))(oxc-parser@0.154.0)(rolldown@1.3.4)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
       consola: 3.4.2
       fnv1a-64: 0.1.2
       local-pkg: 2.0.0
@@ -7303,6 +7291,41 @@ snapshots:
       verkit: 0.5.0
     optionalDependencies:
       '@nuxt/schema': 4.7.1
+      confbox: 0.3.2
+      dotenv: 17.4.2
+      giget: 3.3.1
+      jiti: 2.7.0
+      mlly: 1.8.2
+      oxc-parser: 0.154.0
+      rolldown: 1.3.4
+    transitivePeerDependencies:
+      - magic-string
+      - unplugin
+
+  '@nuxt/kit@4.7.1(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))':
+    dependencies:
+      consola: 3.4.2
+      defu: 6.1.7
+      destr: 2.0.5
+      errx: 0.2.2
+      exsolve: 1.2.0
+      ignore: 7.0.17
+      klona: 2.0.6
+      microdiff: 1.6.0
+      nostics: 1.4.0
+      package-manager-detector: 1.9.0
+      pathe: 2.0.3
+      rc9: 3.1.0
+      rou3: 1.0.0
+      scule: 1.3.0
+      std-env: 4.3.0
+      tinyexec: 1.4.0
+      tinyglobby: 0.2.17
+      unctx: 3.0.1(magic-string@1.4.5)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
+      unrouting: 0.3.3
+      verkit: 0.5.0
+    optionalDependencies:
+      '@nuxt/schema': 4.7.0
       confbox: 0.3.2
       dotenv: 17.4.2
       giget: 3.3.1
@@ -7595,8 +7618,8 @@ snapshots:
       typescript: 5.9.3
       ufo: 1.6.4
       unplugin: 3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      unplugin-auto-import: 21.1.0(@nuxt/kit@4.7.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(@vueuse/core@14.4.0(vue@3.5.46(typescript@5.9.3)))(esbuild@0.28.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
-      unplugin-vue-components: 32.1.0(@nuxt/kit@4.7.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.46(typescript@5.9.3))
+      unplugin-auto-import: 21.1.0(@nuxt/kit@4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(@vueuse/core@14.4.0(vue@3.5.46(typescript@5.9.3)))(esbuild@0.28.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
+      unplugin-vue-components: 32.1.0(@nuxt/kit@4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.46(typescript@5.9.3))
       vaul-vue: 0.4.1(reka-ui@2.11.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
       vue-component-type-helpers: 3.3.14
     optionalDependencies:
@@ -7775,7 +7798,7 @@ snapshots:
 
   '@nuxtjs/color-mode@4.1.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))':
     dependencies:
-      '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
+      '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
       defu: 6.1.7
       exsolve: 1.2.0
       pathe: 2.0.3
@@ -7832,7 +7855,7 @@ snapshots:
       remark-rehype: 11.1.2
       remark-stringify: 11.0.0
       scule: 1.3.0
-      shiki: 4.6.0
+      shiki: 4.6.1
       ufo: 1.6.4
       unified: 11.0.5
       unist-builder: 4.0.0
@@ -8140,20 +8163,38 @@ snapshots:
       '@types/hast': 3.0.5
       hast-util-to-html: 9.0.6
 
+  '@shikijs/core@4.6.1':
+    dependencies:
+      '@shikijs/primitive': 4.6.1
+      '@shikijs/types': 4.6.1
+      '@shikijs/vscode-textmate': 10.1.0
+      '@types/hast': 3.0.5
+      hast-util-to-html: 9.0.6
+
   '@shikijs/engine-javascript@4.6.0':
     dependencies:
       '@shikijs/types': 4.6.0
       '@shikijs/vscode-textmate': 10.1.0
       oniguruma-to-es: 4.3.6
 
-  '@shikijs/engine-oniguruma@4.6.0':
+  '@shikijs/engine-javascript@4.6.1':
     dependencies:
-      '@shikijs/types': 4.6.0
+      '@shikijs/types': 4.6.1
+      '@shikijs/vscode-textmate': 10.1.0
+      oniguruma-to-es: 4.3.6
+
+  '@shikijs/engine-oniguruma@4.6.1':
+    dependencies:
+      '@shikijs/types': 4.6.1
       '@shikijs/vscode-textmate': 10.1.0
 
   '@shikijs/langs@4.6.0':
     dependencies:
       '@shikijs/types': 4.6.0
+
+  '@shikijs/langs@4.6.1':
+    dependencies:
+      '@shikijs/types': 4.6.1
 
   '@shikijs/primitive@4.6.0':
     dependencies:
@@ -8161,9 +8202,19 @@ snapshots:
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
+  '@shikijs/primitive@4.6.1':
+    dependencies:
+      '@shikijs/types': 4.6.1
+      '@shikijs/vscode-textmate': 10.1.0
+      '@types/hast': 3.0.5
+
   '@shikijs/themes@4.6.0':
     dependencies:
       '@shikijs/types': 4.6.0
+
+  '@shikijs/themes@4.6.1':
+    dependencies:
+      '@shikijs/types': 4.6.1
 
   '@shikijs/transformers@4.6.0':
     dependencies:
@@ -8171,6 +8222,11 @@ snapshots:
       '@shikijs/types': 4.6.0
 
   '@shikijs/types@4.6.0':
+    dependencies:
+      '@shikijs/vscode-textmate': 10.1.0
+      '@types/hast': 3.0.5
+
+  '@shikijs/types@4.6.1':
     dependencies:
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
@@ -11294,7 +11350,7 @@ snapshots:
       oxc-parser: 0.154.0
       rolldown: 1.3.4
 
-  p-retry@8.0.1:
+  p-retry@9.0.0:
     dependencies:
       is-network-error: 1.3.2
 
@@ -11416,7 +11472,7 @@ snapshots:
 
   powershell-utils@0.2.1: {}
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   pretty-bytes@7.2.0: {}
 
@@ -11933,14 +11989,14 @@ snapshots:
   shell-quote@1.12.0:
     optional: true
 
-  shiki@4.6.0:
+  shiki@4.6.1:
     dependencies:
-      '@shikijs/core': 4.6.0
-      '@shikijs/engine-javascript': 4.6.0
-      '@shikijs/engine-oniguruma': 4.6.0
-      '@shikijs/langs': 4.6.0
-      '@shikijs/themes': 4.6.0
-      '@shikijs/types': 4.6.0
+      '@shikijs/core': 4.6.1
+      '@shikijs/engine-javascript': 4.6.1
+      '@shikijs/engine-oniguruma': 4.6.1
+      '@shikijs/langs': 4.6.1
+      '@shikijs/themes': 4.6.1
+      '@shikijs/types': 4.6.1
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
@@ -11961,8 +12017,6 @@ snapshots:
       mrmime: 2.0.1
       totalist: 3.0.1
     optional: true
-
-  sisteransi@1.0.5: {}
 
   sisteransi@2.0.1: {}
 
@@ -12404,7 +12458,7 @@ snapshots:
     dependencies:
       normalize-path: 2.1.1
 
-  unplugin-auto-import@21.1.0(@nuxt/kit@4.7.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(@vueuse/core@14.4.0(vue@3.5.46(typescript@5.9.3)))(esbuild@0.28.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)):
+  unplugin-auto-import@21.1.0(@nuxt/kit@4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(@vueuse/core@14.4.0(vue@3.5.46(typescript@5.9.3)))(esbuild@0.28.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       local-pkg: 1.2.1
       magic-string: 1.4.5
@@ -12413,7 +12467,7 @@ snapshots:
       unplugin: 3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       unplugin-utils: 0.3.2
     optionalDependencies:
-      '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
+      '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
       '@vueuse/core': 14.4.0(vue@3.5.46(typescript@5.9.3))
     transitivePeerDependencies:
       - '@farmfe/core'
@@ -12433,7 +12487,7 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin-vue-components@32.1.0(@nuxt/kit@4.7.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.46(typescript@5.9.3)):
+  unplugin-vue-components@32.1.0(@nuxt/kit@4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))))(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.46(typescript@5.9.3)):
     dependencies:
       chokidar: 5.0.0
       local-pkg: 1.2.1
@@ -12446,7 +12500,7 @@ snapshots:
       unplugin-utils: 0.3.2
       vue: 3.5.46(typescript@5.9.3)
     optionalDependencies:
-      '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
+      '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rsbuild/core'
