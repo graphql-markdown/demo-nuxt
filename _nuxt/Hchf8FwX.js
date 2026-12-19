@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Pn as e,Wn as t,Xn as n,_ as r,bn as i,et as a,vn as o,wr as s,xn as c}from"#entry";import{t as l}from"./CyxMMBv9.js";var u={__name:`UIcon`,props:{name:{type:null,required:!0},mode:{type:String,required:!1},size:{type:[String,Number],required:!1},customize:{type:[Function,Boolean,null],required:!1}},setup(u){let d=u,f=a(o(()=>({mode:d.mode,size:d.size,customize:d.customize})));return(a,o)=>typeof u.name==`string`?(t(),i(s(l),e({key:0,name:u.name},s(f)),null,16,[`name`])):s(r)(u.name)?c(``,!0):(t(),i(n(u.name),{key:1}))}};export{u as t};
