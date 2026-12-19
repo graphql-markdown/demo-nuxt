@@ -24,7 +24,7 @@
     "shiki": "^4.6.1",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
     "@argos-ci/playwright": "^8.0.3",
