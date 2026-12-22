@@ -13,9 +13,9 @@
     "postinstall": "nuxi prepare"
   },
   "dependencies": {
-    "@graphql-markdown/formatters": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c4",
-    "@graphql-markdown/nuxt-theme": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@1ab70c4",
-    "@graphql-markdown/printer-legacy": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@1ab70c4",
+    "@graphql-markdown/formatters": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d133",
+    "@graphql-markdown/nuxt-theme": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@676d133",
+    "@graphql-markdown/printer-legacy": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@676d133",
     "@nuxt/content": "^3.17.0",
     "@nuxt/ui": "^4.13.3",
     "better-sqlite3": "^13.2.0",
@@ -28,9 +28,9 @@
   },
   "devDependencies": {
     "@argos-ci/playwright": "^8.2.0",
-    "@graphql-markdown/changelog": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4",
-    "@graphql-markdown/cli": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@1ab70c4",
-    "@graphql-markdown/graphql": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4",
+    "@graphql-markdown/changelog": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133",
+    "@graphql-markdown/cli": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@676d133",
+    "@graphql-markdown/graphql": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133",
     "@graphql-tools/url-loader": "^10.1.0",
     "@iconify-json/lucide": "^1.2.167",
     "@playwright/test": "^1.66.0",

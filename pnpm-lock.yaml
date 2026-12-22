@@ -5,27 +5,27 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@graphql-markdown/core': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4
-  '@graphql-markdown/diff': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@1ab70c4
-  '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4
-  '@graphql-markdown/helpers': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@1ab70c4
-  '@graphql-markdown/telemetry': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@1ab70c4
-  '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-  '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4
+  '@graphql-markdown/core': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133
+  '@graphql-markdown/diff': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@676d133
+  '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133
+  '@graphql-markdown/helpers': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@676d133
+  '@graphql-markdown/telemetry': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@676d133
+  '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+  '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133
 
 importers:
 
   .:
     dependencies:
       '@graphql-markdown/formatters':
-        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c4
-        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c4(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d133
+        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d133(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
       '@graphql-markdown/nuxt-theme':
-        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@1ab70c4
-        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@1ab70c4(a93af77ca763e7e99b3d4ec5e3585fb1)
+        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@676d133
+        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@676d133(dd5c487eeb69aebac74c369aa20204aa)
       '@graphql-markdown/printer-legacy':
-        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@1ab70c4
-        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@1ab70c4(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@676d133
+        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@676d133(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
       '@nuxt/content':
         specifier: ^3.17.0
         version: 3.17.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.160.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(magic-string@1.4.5)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(rollup@4.68.8)(supports-color@10.2.2)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
@@ -58,14 +58,14 @@ importers:
         specifier: ^8.2.0
         version: 8.2.0(@types/node@26.6.12)(supports-color@10.2.2)
       '@graphql-markdown/changelog':
-        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4
-        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3)
+        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133
+        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3)
       '@graphql-markdown/cli':
-        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@1ab70c4
-        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.3)(typescript@5.9.3)(ws@8.23.0)
+        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@676d133
+        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.3)(typescript@5.9.3)(ws@8.23.0)
       '@graphql-markdown/graphql':
-        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4
-        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+        specifier: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133
+        version: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
       '@graphql-tools/url-loader':
         specifier: ^10.1.0
         version: 10.1.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(ws@8.23.0)
@@ -497,48 +497,48 @@ packages:
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
 
-  '@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4':
-    resolution: {integrity: sha512-WvQ2NvXf8iKYnm0K3ehHWZFzsqFmZhqlEpKjvhWkBEHvSC+4z7Rhv9XBuNESEpiWRC4Xa5sUKMGc/1e4GnS1AQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133':
+    resolution: {integrity: sha512-vWZ4nrfTWEaxGI9lcrwAgXbBz09PDFfQdXcAW5uEmUlsLwr4ZnS0jmhDnDKkvUCfvpIOBxpYmYl/9ZS/v0BtnQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
 
-  '@graphql-markdown/cli@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@1ab70c4':
-    resolution: {integrity: sha512-VDztXs+OoTXg+mnP5YiSpY/MWvH7UVNxyXC0SH6MdrUd6WPSz3wcURzYpNOFSlf2VD/uW+6sYlKKNnWh0Hs2lQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/cli@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@676d133':
+    resolution: {integrity: sha512-g7KnSOyUU+UlmF1BGB40dbCB1yzHlCnfDi6CkxIidka9NWXiADbo7j1wpx4zDtequAsqXOtHfj2KtGBgHArMoQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     hasBin: true
     peerDependencies:
       '@graphql-markdown/changelog': ^1.0.0
-      '@graphql-markdown/graphql': ^0.0.0-preview-1ab70c4
+      '@graphql-markdown/graphql': ^0.0.0-preview-676d133
     peerDependenciesMeta:
       '@graphql-markdown/changelog':
         optional: true
       '@graphql-markdown/graphql':
         optional: true
 
-  '@graphql-markdown/cli@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@1ab70c44a8bea38131dc814f7913a585c6d3ca28':
-    resolution: {integrity: sha512-VDztXs+OoTXg+mnP5YiSpY/MWvH7UVNxyXC0SH6MdrUd6WPSz3wcURzYpNOFSlf2VD/uW+6sYlKKNnWh0Hs2lQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@1ab70c44a8bea38131dc814f7913a585c6d3ca28}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/cli@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@676d1334d8fca082b04895cddc1f3e0d15ce14d4':
+    resolution: {integrity: sha512-g7KnSOyUU+UlmF1BGB40dbCB1yzHlCnfDi6CkxIidka9NWXiADbo7j1wpx4zDtequAsqXOtHfj2KtGBgHArMoQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@676d1334d8fca082b04895cddc1f3e0d15ce14d4}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     hasBin: true
     peerDependencies:
       '@graphql-markdown/changelog': ^1.0.0
-      '@graphql-markdown/graphql': ^0.0.0-preview-1ab70c4
+      '@graphql-markdown/graphql': ^0.0.0-preview-676d133
     peerDependenciesMeta:
       '@graphql-markdown/changelog':
         optional: true
       '@graphql-markdown/graphql':
         optional: true
 
-  '@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4':
-    resolution: {integrity: sha512-eLFic+H+a0g0wSEZQFs08agsDWt4RuAgTpqRRzA+zk1W3VJhw/4jeb1hit5xy7yhphYQB/L2HH0EXA0TEG0ZSw==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133':
+    resolution: {integrity: sha512-KggLgNCt4GG711NERdilkchm4i2VIWoyHr1vfQ5KoQUQ3Q1nupabjMLvZ47+sLB9Ps+PscU1xnuoBsTAZvuKNw==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     peerDependencies:
       '@graphql-markdown/changelog': ^1.0.0
-      '@graphql-markdown/helpers': ^0.0.0-preview-1ab70c4
+      '@graphql-markdown/helpers': ^0.0.0-preview-676d133
       graphql: ^16.0.0 || ^17.0.0
       graphql-config: ^5.1.8 || ^6.0.0
     peerDependenciesMeta:
@@ -549,16 +549,16 @@ packages:
       graphql-config:
         optional: true
 
-  '@graphql-markdown/diff@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@1ab70c4':
-    resolution: {integrity: sha512-QMFODmksvoHLlFOHmGGbdluvj3pZEVlp6QWaRou8Utkao34qdvi3y5H+daigGE18niVdMpuTMOEFl1On3wrP9A==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/diff@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@676d133':
+    resolution: {integrity: sha512-n5RcLCoXduqaw2/ruepY00ptmSPJMNDDzkyfRxLv1BojhftkIZa3jJamYL9tHEMuSEvL4aQQGLIqxI2JPFuSGg==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
 
-  '@graphql-markdown/formatters@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c4':
-    resolution: {integrity: sha512-DfYE53jC3qeN53eiuqhZClC/PWWtqjIdOmkoI16sP2Hxx9DFcvfpH9IetJmQo/9/wt50B7bbL772QdNDXcdulw==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/formatters@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d133':
+    resolution: {integrity: sha512-ia91P4I7lCyIRK6A9DU2CRjPxkbM/VakbbYZ9XrZb+Z87nEXQooqyGGpFN8lsBZZYKrxKZT5D6RoMc857A9LVA==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     peerDependencies:
       '@graphql-markdown/core': ^1.29.0
@@ -566,9 +566,9 @@ packages:
       '@graphql-markdown/core':
         optional: true
 
-  '@graphql-markdown/formatters@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c44a8bea38131dc814f7913a585c6d3ca28':
-    resolution: {integrity: sha512-DfYE53jC3qeN53eiuqhZClC/PWWtqjIdOmkoI16sP2Hxx9DFcvfpH9IetJmQo/9/wt50B7bbL772QdNDXcdulw==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c44a8bea38131dc814f7913a585c6d3ca28}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/formatters@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d1334d8fca082b04895cddc1f3e0d15ce14d4':
+    resolution: {integrity: sha512-ia91P4I7lCyIRK6A9DU2CRjPxkbM/VakbbYZ9XrZb+Z87nEXQooqyGGpFN8lsBZZYKrxKZT5D6RoMc857A9LVA==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d1334d8fca082b04895cddc1f3e0d15ce14d4}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     peerDependencies:
       '@graphql-markdown/core': ^1.29.0
@@ -576,9 +576,9 @@ packages:
       '@graphql-markdown/core':
         optional: true
 
-  '@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4':
-    resolution: {integrity: sha512-Sr/SNDckT0cLwkmJZhUPS4X9orgtk2WmurEUk6YEQ22HxKNDngCN+0j4quLeSHyNVadGGaLEPQ469h/9ookcEg==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133':
+    resolution: {integrity: sha512-tC/C8JuMK6Q9hALwPbC6Qk7xZL6JU9Qf2KoJif2MPn5S64e4m9zbtHKyZRLIqDq1S30A1pn7A8Q4LrQMBncWOQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -587,9 +587,9 @@ packages:
       graphql-config:
         optional: true
 
-  '@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c44a8bea38131dc814f7913a585c6d3ca28':
-    resolution: {integrity: sha512-Sr/SNDckT0cLwkmJZhUPS4X9orgtk2WmurEUk6YEQ22HxKNDngCN+0j4quLeSHyNVadGGaLEPQ469h/9ookcEg==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c44a8bea38131dc814f7913a585c6d3ca28}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d1334d8fca082b04895cddc1f3e0d15ce14d4':
+    resolution: {integrity: sha512-tC/C8JuMK6Q9hALwPbC6Qk7xZL6JU9Qf2KoJif2MPn5S64e4m9zbtHKyZRLIqDq1S30A1pn7A8Q4LrQMBncWOQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d1334d8fca082b04895cddc1f3e0d15ce14d4}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -598,47 +598,47 @@ packages:
       graphql-config:
         optional: true
 
-  '@graphql-markdown/helpers@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@1ab70c4':
-    resolution: {integrity: sha512-MBni8Oat7saWqqNfSafu7n6RNCIBa8+vLElfFsr8z6B7KHG2mPBn3rzr+RR2Fmwf+6QaTT2ojwCuBGNzRpcdSQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/helpers@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@676d133':
+    resolution: {integrity: sha512-lPS/9DHjQ/PVymZ6hNGODiWcxoYQPcDxB2c4lugT2438V6EfFIp2u2+97ZwnCNHxke3dBqBNtAFK7kssh+jFXQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
 
-  '@graphql-markdown/logger@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4':
-    resolution: {integrity: sha512-14/z6Aid/XPKKIcLDBK7nXt7USugGOh4sqX4flaABtPyOOFJDItE2a0ptdN26IC7iBvGiVhAJ2wl1KBOiloqOQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/logger@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133':
+    resolution: {integrity: sha512-JclY1Fp2xQzWtjWnAp75sRIVPqcZQTljL4iLUiCAs/l2qI2PramtRnntTUHppwMM9quxT6yXWvW6Cc/Ot5O74A==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
 
-  '@graphql-markdown/nuxt-theme@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@1ab70c4':
-    resolution: {integrity: sha512-54WH363nWTSNCgmZP3Kf4mlL8q8uRmsGQLTtZLhuRMrpbEYXpFRHHPQGGniv6lBYQLqiaWvBVqUAk4APlBDTuw==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/nuxt-theme@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@676d133':
+    resolution: {integrity: sha512-qAjoEtn3Ij8yZPHsxMEak3W+OD7E8eUsZWj6tQla3bRJU1MmQdgGan3/qNbWqH/9ymeo0fSexXO1TF9KmkHBGw==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     hasBin: true
 
-  '@graphql-markdown/printer-legacy@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@1ab70c4':
-    resolution: {integrity: sha512-8yTmnh1xKPLKN05hGzPbRuklE6gTNS/3FNhA+JJUS7OVRIjz3SCCw1RJM/3ZNgM1sEaqEdS6T7/LI8343vkxIw==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/printer-legacy@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@676d133':
+    resolution: {integrity: sha512-P9Z4SIzG4wY9p+7j5l5biy27tPd5jKiNKJ7fRbNrTTl7Vo+tDr88gp/M9zKvRjCe6CNvIff2wDEosj+tjSqxdQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
 
-  '@graphql-markdown/printer-legacy@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@1ab70c44a8bea38131dc814f7913a585c6d3ca28':
-    resolution: {integrity: sha512-8yTmnh1xKPLKN05hGzPbRuklE6gTNS/3FNhA+JJUS7OVRIjz3SCCw1RJM/3ZNgM1sEaqEdS6T7/LI8343vkxIw==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@1ab70c44a8bea38131dc814f7913a585c6d3ca28}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/printer-legacy@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@676d1334d8fca082b04895cddc1f3e0d15ce14d4':
+    resolution: {integrity: sha512-P9Z4SIzG4wY9p+7j5l5biy27tPd5jKiNKJ7fRbNrTTl7Vo+tDr88gp/M9zKvRjCe6CNvIff2wDEosj+tjSqxdQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@676d1334d8fca082b04895cddc1f3e0d15ce14d4}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
 
-  '@graphql-markdown/telemetry@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@1ab70c4':
-    resolution: {integrity: sha512-oBjspfX2XaZfwusBLHLA+FWkaymkSVj5L61pfQ8HBp7GlI8M4+6MTiG25FMzgt6DWD0n4ftHyljY4PVCxicYaQ==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/telemetry@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@676d133':
+    resolution: {integrity: sha512-/RDBbImncHp6XkfAOeL1Awq2ZNCSbHKYuD1ddTsBcIszaunDA6rlwRTP2Jq41z+fdFPNUwo382r9wm9lGYZCYA==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
 
-  '@graphql-markdown/types@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4':
-    resolution: {integrity: sha512-bRMBCgGnT9UXsuVqRbR3V/q9+CqS2sy7tcUbL1E/vPCFIU0AWtzpchZHHPqwqYVIqIXa55zvEnZlXsg2DD9A9Q==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/types@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133':
+    resolution: {integrity: sha512-9fNrfFcLhQAUvDEhpaOavXwhvMv2ClO64E9n6qMUuYnBNWx0MLKdtMSGW4V4VaRBf+u+nAwIV24GBINtP5hU3w==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
 
-  '@graphql-markdown/utils@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4':
-    resolution: {integrity: sha512-u38eMZRbiYMq/O3GjeXTAcla7YNtkd4zG/VPho+1z3oH+ffNfoULF4JR1e3KzOIUZKP710ID4tVk5bgcm5vUeg==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4}
-    version: 0.0.0-preview-1ab70c4
+  '@graphql-markdown/utils@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133':
+    resolution: {integrity: sha512-QQAy1DYgWjZ/WXRB9l5IHPJVmqzADaRycr0Gm+x3gHwh3G6JUEelDQvC9UeDCyPZYm8fJ95XKVODf+PLxjQszg==, tarball: https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133}
+    version: 0.0.0-preview-676d133
     engines: {node: '>=22.18.0'}
     peerDependencies:
       prettier: ^3.0.0
@@ -6269,12 +6269,12 @@ snapshots:
       object-inspect: 1.14.0
       tslib: 2.6.3
 
-  '@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3)':
+  '@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3)':
     dependencies:
-      '@graphql-markdown/diff': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@1ab70c4(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4(prettier@3.10.3)
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/diff': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@676d133(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133(prettier@3.10.3)
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
       '@graphql-tools/graphql-file-loader': 9.1.2(graphql@17.1.0)
       '@graphql-tools/load': 9.1.2(graphql@17.1.0)
       graphql: 17.1.0
@@ -6282,19 +6282,19 @@ snapshots:
     transitivePeerDependencies:
       - prettier
 
-  '@graphql-markdown/cli@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.3)(typescript@5.9.3)(ws@8.23.0)':
+  '@graphql-markdown/cli@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.3)(typescript@5.9.3)(ws@8.23.0)':
     dependencies:
-      '@graphql-markdown/core': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4(prettier@3.10.3)
-      '@graphql-markdown/telemetry': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@1ab70c4
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/core': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133(prettier@3.10.3)
+      '@graphql-markdown/telemetry': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@676d133
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
       commander: 15.0.0
       graphql-config: 6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0)
       yaml: 2.9.1
     optionalDependencies:
-      '@graphql-markdown/changelog': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/changelog': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
     transitivePeerDependencies:
       - '@fastify/websocket'
       - '@graphql-markdown/helpers'
@@ -6306,19 +6306,19 @@ snapshots:
       - typescript
       - ws
 
-  '@graphql-markdown/cli@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@1ab70c44a8bea38131dc814f7913a585c6d3ca28(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.3)(typescript@5.9.3)(ws@8.23.0)':
+  '@graphql-markdown/cli@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@676d1334d8fca082b04895cddc1f3e0d15ce14d4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.3)(typescript@5.9.3)(ws@8.23.0)':
     dependencies:
-      '@graphql-markdown/core': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4(prettier@3.10.3)
-      '@graphql-markdown/telemetry': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@1ab70c4
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/core': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133(prettier@3.10.3)
+      '@graphql-markdown/telemetry': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@676d133
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
       commander: 15.0.0
       graphql-config: 6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0)
       yaml: 2.9.1
     optionalDependencies:
-      '@graphql-markdown/changelog': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/changelog': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
     transitivePeerDependencies:
       - '@fastify/websocket'
       - '@graphql-markdown/helpers'
@@ -6330,28 +6330,28 @@ snapshots:
       - typescript
       - ws
 
-  '@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
+  '@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
     dependencies:
       '@fastify/deepmerge': 4.0.0
-      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c44a8bea38131dc814f7913a585c6d3ca28(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4(prettier@3.10.3)
-      '@graphql-markdown/printer-legacy': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@1ab70c44a8bea38131dc814f7913a585c6d3ca28(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/telemetry': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@1ab70c4
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d1334d8fca082b04895cddc1f3e0d15ce14d4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133(prettier@3.10.3)
+      '@graphql-markdown/printer-legacy': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@676d1334d8fca082b04895cddc1f3e0d15ce14d4(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/telemetry': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@676d133
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
       graphql: 17.1.0
     optionalDependencies:
-      '@graphql-markdown/changelog': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/changelog': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3)
       graphql-config: 6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0)
     transitivePeerDependencies:
       - prettier
 
-  '@graphql-markdown/diff@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@1ab70c4(graphql@17.1.0)(prettier@3.10.3)':
+  '@graphql-markdown/diff@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@676d133(graphql@17.1.0)(prettier@3.10.3)':
     dependencies:
       '@graphql-inspector/core': 9.1.0(graphql@17.1.0)
-      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4(prettier@3.10.3)
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133(prettier@3.10.3)
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
       '@graphql-tools/graphql-file-loader': 9.1.2(graphql@17.1.0)
       '@graphql-tools/load': 9.1.2(graphql@17.1.0)
       '@graphql-tools/utils': 13.2.3(graphql@17.1.0)
@@ -6359,36 +6359,36 @@ snapshots:
     transitivePeerDependencies:
       - prettier
 
-  '@graphql-markdown/formatters@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c4(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
+  '@graphql-markdown/formatters@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d133(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
     dependencies:
-      '@graphql-markdown/helpers': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4(prettier@3.10.3)
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/helpers': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133(prettier@3.10.3)
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
     optionalDependencies:
-      '@graphql-markdown/core': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/core': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
     transitivePeerDependencies:
       - graphql
       - graphql-config
       - prettier
 
-  '@graphql-markdown/formatters@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c44a8bea38131dc814f7913a585c6d3ca28(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
+  '@graphql-markdown/formatters@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d1334d8fca082b04895cddc1f3e0d15ce14d4(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
     dependencies:
-      '@graphql-markdown/helpers': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4(prettier@3.10.3)
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/helpers': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/logger': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133(prettier@3.10.3)
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
     optionalDependencies:
-      '@graphql-markdown/core': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/core': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
     transitivePeerDependencies:
       - graphql
       - graphql-config
       - prettier
 
-  '@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
+  '@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
     dependencies:
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
       '@graphql-tools/load': 9.1.2(graphql@17.1.0)
       graphql: 17.1.0
     optionalDependencies:
@@ -6396,10 +6396,10 @@ snapshots:
     transitivePeerDependencies:
       - prettier
 
-  '@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c44a8bea38131dc814f7913a585c6d3ca28(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
+  '@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d1334d8fca082b04895cddc1f3e0d15ce14d4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
     dependencies:
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
       '@graphql-tools/load': 9.1.2(graphql@17.1.0)
       graphql: 17.1.0
     optionalDependencies:
@@ -6407,29 +6407,29 @@ snapshots:
     transitivePeerDependencies:
       - prettier
 
-  '@graphql-markdown/helpers@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
+  '@graphql-markdown/helpers@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
     dependencies:
-      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c44a8bea38131dc814f7913a585c6d3ca28(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d1334d8fca082b04895cddc1f3e0d15ce14d4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
       graphql: 17.1.0
     transitivePeerDependencies:
       - graphql-config
       - prettier
 
-  '@graphql-markdown/logger@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4(prettier@3.10.3)':
+  '@graphql-markdown/logger@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133(prettier@3.10.3)':
     dependencies:
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
     transitivePeerDependencies:
       - prettier
 
-  '@graphql-markdown/nuxt-theme@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@1ab70c4(a93af77ca763e7e99b3d4ec5e3585fb1)':
+  '@graphql-markdown/nuxt-theme@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@676d133(dd5c487eeb69aebac74c369aa20204aa)':
     dependencies:
       '@clack/prompts': 1.9.0
-      '@graphql-markdown/cli': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@1ab70c44a8bea38131dc814f7913a585c6d3ca28(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.3)(typescript@5.9.3)(ws@8.23.0)
-      '@graphql-markdown/formatters': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c44a8bea38131dc814f7913a585c6d3ca28(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/cli': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@676d1334d8fca082b04895cddc1f3e0d15ce14d4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(@graphql-markdown/graphql@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d133(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(prettier@3.10.3)(typescript@5.9.3)(ws@8.23.0)
+      '@graphql-markdown/formatters': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d1334d8fca082b04895cddc1f3e0d15ce14d4(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
       '@nuxt/content': 3.17.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.160.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(magic-string@1.4.5)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(rollup@4.68.8)(supports-color@10.2.2)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.154.0)(rolldown@1.3.4)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
       '@nuxt/ui': 4.13.3(bf3862f6b26898c70f81957c3da78eb8)
@@ -6555,43 +6555,43 @@ snapshots:
       - yup
       - zod
 
-  '@graphql-markdown/printer-legacy@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@1ab70c4(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
+  '@graphql-markdown/printer-legacy@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@676d133(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
     dependencies:
-      '@graphql-markdown/formatters': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c44a8bea38131dc814f7913a585c6d3ca28(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c44a8bea38131dc814f7913a585c6d3ca28(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/formatters': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d1334d8fca082b04895cddc1f3e0d15ce14d4(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d1334d8fca082b04895cddc1f3e0d15ce14d4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
     transitivePeerDependencies:
       - '@graphql-markdown/core'
       - graphql
       - graphql-config
       - prettier
 
-  '@graphql-markdown/printer-legacy@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@1ab70c44a8bea38131dc814f7913a585c6d3ca28(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
+  '@graphql-markdown/printer-legacy@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@676d1334d8fca082b04895cddc1f3e0d15ce14d4(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)':
     dependencies:
-      '@graphql-markdown/formatters': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@1ab70c44a8bea38131dc814f7913a585c6d3ca28(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@1ab70c4(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@1ab70c44a8bea38131dc814f7913a585c6d3ca28(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
-      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)
+      '@graphql-markdown/formatters': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@676d1334d8fca082b04895cddc1f3e0d15ce14d4(@graphql-markdown/core@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133(@graphql-markdown/changelog@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@676d133(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3))(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/graphql': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@676d1334d8fca082b04895cddc1f3e0d15ce14d4(graphql-config@6.0.0(@types/node@26.6.12)(crossws@0.4.17(srvx@1.0.8))(graphql@17.1.0)(typescript@5.9.3)(ws@8.23.0))(graphql@17.1.0)(prettier@3.10.3)
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
+      '@graphql-markdown/utils': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)
     transitivePeerDependencies:
       - '@graphql-markdown/core'
       - graphql
       - graphql-config
       - prettier
 
-  '@graphql-markdown/telemetry@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@1ab70c4':
+  '@graphql-markdown/telemetry@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@676d133':
     dependencies:
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
 
-  '@graphql-markdown/types@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4':
+  '@graphql-markdown/types@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133':
     dependencies:
       '@graphql-tools/load': 9.1.2(graphql@17.1.0)
       '@graphql-tools/utils': 13.2.3(graphql@17.1.0)
       graphql: 17.1.0
 
-  '@graphql-markdown/utils@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4(prettier@3.10.3)':
+  '@graphql-markdown/utils@https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133(prettier@3.10.3)':
     dependencies:
-      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4
+      '@graphql-markdown/types': https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133
     optionalDependencies:
       prettier: 3.10.3
 

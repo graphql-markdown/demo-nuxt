@@ -22,13 +22,13 @@ minimumReleaseAgeExclude:
 # Preview build of PR #3950 (schema changelog): every GraphQL-Markdown package
 # comes from the same pkg.pr.new build.
 overrides:
-  '@graphql-markdown/core': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@1ab70c4'
-  '@graphql-markdown/diff': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@1ab70c4'
-  '@graphql-markdown/logger': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@1ab70c4'
-  '@graphql-markdown/helpers': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@1ab70c4'
-  '@graphql-markdown/telemetry': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@1ab70c4'
-  '@graphql-markdown/types': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@1ab70c4'
-  '@graphql-markdown/utils': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@1ab70c4'
+  '@graphql-markdown/core': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@676d133'
+  '@graphql-markdown/diff': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@676d133'
+  '@graphql-markdown/logger': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@676d133'
+  '@graphql-markdown/helpers': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@676d133'
+  '@graphql-markdown/telemetry': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@676d133'
+  '@graphql-markdown/types': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@676d133'
+  '@graphql-markdown/utils': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@676d133'
 
 # Preview packages depend on each other through pkg.pr.new URLs.
 blockExoticSubdeps: false

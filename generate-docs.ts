@@ -14,7 +14,7 @@ export const generate = createGenerateDocs({
   homepage: "./schema/homepage.md",
   // Schema changelog from committed snapshots (the schema is remote, so there
   // is no git history to read). Entries are recorded with `gqlmd changelog update`.
-  changelog: { source: "snapshot", file: "changelog" },
+  changelog: { source: "snapshot", file: "changelog", badges: true },
   // Demo builds should not send anonymous usage telemetry.
   telemetry: false,
   // The theme formatter, extended to link the types named in deprecation
