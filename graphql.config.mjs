@@ -3,9 +3,6 @@
 // this project only renders the Markdown copies (`pnpm run copies`).
 import { referenceOptions } from "./lib/reference-options.mjs";
 
-// Formatter paths must be absolute: a relative path is not resolved from the project folder
-const local = (path) => new URL(path, import.meta.url).href;
-
 export default {
   projects: {
     markdown: {
@@ -20,7 +17,7 @@ export default {
           rootPath: "./.markdown-copies",
           // The theme's default, so a copy has the path of its page
           baseURL: "api-reference",
-          formatter: local("./lib/markdown-copy.mjs"),
+          formatter: "./lib/markdown-copy.mjs",
           // The homepage is a page of the site, not a schema entity
           homepage: false,
           // No `{#id}` heading IDs, which plain Markdown doesn't support
