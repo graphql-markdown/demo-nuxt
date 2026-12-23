@@ -1,3 +1,4 @@
+import { readdirSync } from "node:fs";
 import { expect, test, type Page } from "@playwright/test";
 import { argosScreenshot } from "@argos-ci/playwright";
 
@@ -84,6 +85,131 @@ for (const [kind, slug] of entries) {
     await expect(link).toHaveAttribute("target", "_blank");
   });
 }
+
+// A long title must not push its "View as Markdown" link out of its column,
+// which is half the page from 1024px up.
+test("markdown link: fits its column", async ({ page, isMobile }) => {
+  await page.goto("/api-reference");
+  const { width, height } = page.viewportSize()!;
+  for (const columnWidth of isMobile ? [width] : [1024, 1280, 1440]) {
+    await page.setViewportSize({ width: columnWidth, height });
+    const overflowing = await page
+      .locator("article.api-single-page-entry > section:has(> h2)")
+      .evaluateAll((sections) =>
+        sections
+          .filter((section) => {
+            const link = section.querySelector('h2 a[target="_blank"]')!;
+            return (
+              link.getBoundingClientRect().right >
+              section.getBoundingClientRect().right
+            );
+          })
+          .map((section) => section.querySelector("h2")!.id),
+      );
+    expect(overflowing, `at ${columnWidth}px`).toEqual([]);
+  }
+});
+
+// Schema changelog, recorded in `changelog/` (newest entry first).
+// File names start with the entry date.
+const changelogDates = readdirSync(new URL("../../changelog/", import.meta.url))
+  .filter((file) => file.endsWith(".json"))
+  .sort()
+  .reverse()
+  .map((file) => file.slice(0, "YYYY-MM-DD".length));
+
+// Opens the sidebar if needed and returns its navigation.
+const openSidebar = async (page: Page) => {
+  // On small screens the sidebar is a closed slide-over, which renders a second
+  // copy of the navigation when opened.
+  const nav = page.locator(".gqlmd-api-nav").filter({ visible: true });
+  const toggle = page.getByRole("button", { name: "Open navigation" });
+  await expect(nav.or(toggle).first()).toBeVisible();
+  // A click before hydration is lost, so retry until the sidebar is open.
+  await expect(async () => {
+    if (!(await nav.isVisible())) {
+      await toggle.click();
+    }
+    await expect(nav).toBeVisible({ timeout: 1000 });
+  }).toPass();
+  return nav;
+};
+
+test("changelog", async ({ page }) => {
+  const response = await page.goto("/api-reference/changelog");
+  expect(response?.status()).toBe(200);
+  const content = page.locator(".api-document");
+  await expect(
+    content.locator("h2").filter({ hasText: /^\d{4}-\d{2}-\d{2}$/ }),
+  ).toHaveText(changelogDates);
+
+  // One marker, inside the newest entry. Entries are not wrapped in an element,
+  // so check the last dated heading that precedes it.
+  const marker = content.locator("em", { hasText: "Latest changes" });
+  await expect(marker).toHaveCount(1);
+  const heading = await marker.evaluate((element) =>
+    Array.from(document.querySelectorAll(".api-document h2"))
+      .filter(
+        (h2) =>
+          h2.compareDocumentPosition(element) &
+          Node.DOCUMENT_POSITION_FOLLOWING,
+      )
+      .at(-1)
+      ?.textContent?.trim(),
+  );
+  expect(heading).toBe(changelogDates[0]);
+
+  await argosScreenshot(page, "changelog");
+});
+
+test("changelog: type link", async ({ page }) => {
+  await page.goto("/api-reference/changelog");
+  await page
+    .locator(".api-document")
+    .getByRole("link", { name: "SearchResult", exact: true })
+    .first()
+    .click();
+  await expect(page).toHaveURL(/\/api-reference#unions-search-result$/);
+  await expect(page.locator("h2#unions-search-result")).toBeInViewport();
+});
+
+test("changelog: sidebar link", async ({ page }) => {
+  await page.goto("/api-reference");
+  const nav = await openSidebar(page);
+  const link = nav.getByRole("link", { name: "Changelog" });
+  await link.click();
+  await expect(page).toHaveURL(/\/api-reference\/changelog$/);
+  // Not a role query: on small screens the slide-over stays open after the
+  // navigation (theme behaviour), which hides the page from assistive tech.
+  await expect(page.locator("h1", { hasText: "Schema changes" })).toBeVisible();
+});
+
+// The badge tests name types changed by the newest entry: update them when a
+// new entry is recorded.
+test("changelog: sidebar badges", async ({ page }) => {
+  await page.goto("/api-reference");
+  const nav = await openSidebar(page);
+  for (const name of ["SearchResult (new)", "Project (updated)"]) {
+    await expect(nav.getByRole("link", { name, exact: true })).toBeVisible();
+  }
+});
+
+test("changelog: badges on the single page", async ({ page }) => {
+  await page.goto("/api-reference");
+  for (const [slug, badge] of [
+    ["unions-search-result", "new"],
+    ["objects-legacy-project", "updated"],
+  ] as const) {
+    await expect(
+      entry(page, slug).getByText(badge, { exact: true }).first(),
+    ).toBeVisible();
+  }
+  // The changelog stays on its own page.
+  await expect(page.getByText("Latest changes")).toHaveCount(0);
+  await expect(
+    page.locator("main h2").filter({ hasText: /^\d{4}-\d{2}-\d{2}$/ }),
+  ).toHaveCount(0);
+});
 
 test.describe("dark mode", () => {
   test.use({ colorScheme: "dark" });

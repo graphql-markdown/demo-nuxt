@@ -1,4 +1,4 @@
-<!-- swizzled from @graphql-markdown/nuxt-theme@0.3.0 -->
+<!-- swizzled from @graphql-markdown/nuxt-theme@0.0.0-preview-daa5032 -->
 <!--
   Demo-only override of the theme's ApiSinglePageEntry: same entry, plus a
   "View as Markdown" link in the title row to the type's Markdown copy (see
@@ -7,7 +7,7 @@
 <template>
   <article class="api-single-page-entry grid grid-cols-1 lg:grid-cols-2">
     <section class="border-r-0 pr-0 lg:border-r lg:border-default lg:pr-8">
-      <h2 :id="entry.anchorId" class="flex items-center gap-3">
+      <h2 :id="entry.anchorId" class="flex flex-wrap items-center gap-3">
         {{ entry.title }}
         <UBadge color="primary" variant="subtle" size="sm" class="font-mono">{{
           entry.kindLabel
