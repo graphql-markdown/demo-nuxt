@@ -2,9 +2,70 @@
   "date": "2026-12-02T09:00:00.000Z",
   "changes": [
     {
+      "type": "TYPE_ADDED",
+      "message": "Type 'SearchResult' was added",
+      "path": "SearchResult",
+      "changePath": {
+        "kind": "type",
+        "type": "SearchResult"
+      },
+      "category": "added",
+      "criticality": {
+        "level": "SAFE"
+      }
+    },
+    {
+      "type": "UNION_MEMBER_ADDED",
+      "message": "Member 'Folder' was added to Union type 'SearchResult'",
+      "path": "SearchResult",
+      "changePath": {
+        "kind": "type",
+        "type": "SearchResult"
+      },
+      "category": "changed",
+      "criticality": {
+        "level": "SAFE",
+        "reason": "Adding a possible type to Unions may break existing clients that were not programming defensively against a new possible type."
+      }
+    },
+    {
+      "type": "UNION_MEMBER_ADDED",
+      "message": "Member 'Project' was added to Union type 'SearchResult'",
+      "path": "SearchResult",
+      "changePath": {
+        "kind": "type",
+        "type": "SearchResult"
+      },
+      "category": "changed",
+      "criticality": {
+        "level": "SAFE",
+        "reason": "Adding a possible type to Unions may break existing clients that were not programming defensively against a new possible type."
+      }
+    },
+    {
+      "type": "UNION_MEMBER_ADDED",
+      "message": "Member 'User' was added to Union type 'SearchResult'",
+      "path": "SearchResult",
+      "changePath": {
+        "kind": "type",
+        "type": "SearchResult"
+      },
+      "category": "changed",
+      "criticality": {
+        "level": "SAFE",
+        "reason": "Adding a possible type to Unions may break existing clients that were not programming defensively against a new possible type."
+      }
+    },
+    {
       "type": "FIELD_REMOVED",
       "message": "Object field 'Project.archived' was removed",
       "path": "Project.archived",
+      "changePath": {
+        "kind": "member",
+        "type": "Project",
+        "member": "archived"
+      },
+      "category": "removed",
       "criticality": {
         "level": "BREAKING",
         "reason": "Removing a field is a breaking change. It is preferable to deprecate the field before removing it. This applies to removed union fields as well, since removal breaks client operations that contain fragments that reference the removed type through direct (... on RemovedType) or indirect means such as __typename in the consumers."
@@ -14,6 +75,11 @@
       "type": "DIRECTIVE_USAGE_OBJECT_ADDED",
       "message": "Directive '@deprecatedType' was added to object 'LegacyProject'",
       "path": "LegacyProject.@deprecatedType",
+      "changePath": {
+        "kind": "type",
+        "type": "LegacyProject"
+      },
+      "category": "changed",
       "criticality": {
         "level": "DANGEROUS",
         "reason": "Directive '@deprecatedType' was added to object 'LegacyProject'"
@@ -23,6 +89,157 @@
       "type": "DIRECTIVE_USAGE_ARGUMENT_ADDED",
       "message": "Argument 'reason' was added to '@deprecatedType' on type 'LegacyProject'",
       "path": "LegacyProject.@deprecatedType.reason",
+      "changePath": {
+        "kind": "type",
+        "type": "LegacyProject"
+      },
+      "category": "changed",
+      "criticality": {
+        "level": "SAFE"
+      }
+    },
+    {
+      "type": "FIELD_ADDED",
+      "message": "Object field 'Query.search' was added",
+      "path": "Query.search",
+      "changePath": {
+        "kind": "member",
+        "type": "Query",
+        "member": "search"
+      },
+      "category": "added",
+      "criticality": {
+        "level": "SAFE"
+      }
+    },
+    {
+      "type": "FIELD_ARGUMENT_ADDED",
+      "message": "Argument 'Query.search(query:)' of type 'String!' was added",
+      "path": "Query.search.query",
+      "changePath": {
+        "kind": "argument",
+        "type": "Query",
+        "member": "search",
+        "argument": "query"
+      },
+      "category": "added",
+      "criticality": {
+        "level": "SAFE",
+        "reason": "The field is new, so no existing query uses it."
+      }
+    },
+    {
+      "type": "DIRECTIVE_USAGE_FIELD_DEFINITION_ADDED",
+      "message": "Directive '@example' was added to field 'Query.search'",
+      "path": "Query.search.@example",
+      "changePath": {
+        "kind": "member",
+        "type": "Query",
+        "member": "search"
+      },
+      "category": "changed",
+      "criticality": {
+        "level": "SAFE",
+        "reason": "Directive '@example' was added to field 'Query.search'"
+      }
+    },
+    {
+      "type": "DIRECTIVE_USAGE_ARGUMENT_ADDED",
+      "message": "Argument 'value' was added to '@example' on field 'Query.search'",
+      "path": "Query.search.@example.value",
+      "changePath": {
+        "kind": "member",
+        "type": "Query",
+        "member": "search"
+      },
+      "category": "changed",
+      "criticality": {
+        "level": "SAFE"
+      }
+    },
+    {
+      "type": "DIRECTIVE_USAGE_FIELD_DEFINITION_ADDED",
+      "message": "Directive '@exampleVariables' was added to field 'Query.search'",
+      "path": "Query.search.@exampleVariables",
+      "changePath": {
+        "kind": "member",
+        "type": "Query",
+        "member": "search"
+      },
+      "category": "changed",
+      "criticality": {
+        "level": "SAFE",
+        "reason": "Directive '@exampleVariables' was added to field 'Query.search'"
+      }
+    },
+    {
+      "type": "DIRECTIVE_USAGE_ARGUMENT_ADDED",
+      "message": "Argument 'value' was added to '@exampleVariables' on field 'Query.search'",
+      "path": "Query.search.@exampleVariables.value",
+      "changePath": {
+        "kind": "member",
+        "type": "Query",
+        "member": "search"
+      },
+      "category": "changed",
+      "criticality": {
+        "level": "SAFE"
+      }
+    },
+    {
+      "type": "DIRECTIVE_USAGE_FIELD_DEFINITION_ADDED",
+      "message": "Directive '@exampleResponse' was added to field 'Query.search'",
+      "path": "Query.search.@exampleResponse",
+      "changePath": {
+        "kind": "member",
+        "type": "Query",
+        "member": "search"
+      },
+      "category": "changed",
+      "criticality": {
+        "level": "SAFE",
+        "reason": "Directive '@exampleResponse' was added to field 'Query.search'"
+      }
+    },
+    {
+      "type": "DIRECTIVE_USAGE_ARGUMENT_ADDED",
+      "message": "Argument 'value' was added to '@exampleResponse' on field 'Query.search'",
+      "path": "Query.search.@exampleResponse.value",
+      "changePath": {
+        "kind": "member",
+        "type": "Query",
+        "member": "search"
+      },
+      "category": "changed",
+      "criticality": {
+        "level": "SAFE"
+      }
+    },
+    {
+      "type": "ENUM_VALUE_ADDED",
+      "message": "Enum value 'ProjectEventType.ARCHIVED' was added",
+      "path": "ProjectEventType.ARCHIVED",
+      "changePath": {
+        "kind": "member",
+        "type": "ProjectEventType",
+        "member": "ARCHIVED"
+      },
+      "category": "added",
+      "criticality": {
+        "level": "DANGEROUS",
+        "reason": "Adding an enum value may break existing clients that were not programming defensively against an added case when querying an enum."
+      }
+    },
+    {
+      "type": "FIELD_ADDED",
+      "message": "Object field 'ProjectEvent.actor' was added",
+      "path": "ProjectEvent.actor",
+      "changePath": {
+        "kind": "member",
+        "type": "ProjectEvent",
+        "member": "actor"
+      },
+      "category": "added",
       "criticality": {
         "level": "SAFE"
       }

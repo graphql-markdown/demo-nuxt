@@ -1,7 +1,7 @@
 // generate-docs.ts
 import { fileURLToPath } from "node:url";
 import { createGenerateDocs } from "@graphql-markdown/nuxt-theme/generate";
-import referenceOptions from "./lib/reference-options.mjs";
+import referenceOptions, { changelog } from "./lib/reference-options.mjs";
 
 type Options = Parameters<typeof createGenerateDocs>[0];
 
@@ -12,9 +12,8 @@ export const generate = createGenerateDocs({
   ...(referenceOptions as unknown as Options),
   // Rendered as the reference's intro (title, SEO description and body).
   homepage: "./schema/homepage.md",
-  // Schema changelog from committed snapshots (the schema is remote, so there
-  // is no git history to read). Entries are recorded with `gqlmd changelog update`.
-  changelog: { source: "snapshot", file: "changelog", badges: true },
+  // Shared with the Markdown copies, which also record the entries.
+  changelog,
   // Demo builds should not send anonymous usage telemetry.
   telemetry: false,
   // The theme formatter, extended to link the types named in deprecation
