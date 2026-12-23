@@ -13,9 +13,9 @@
     "postinstall": "nuxi prepare"
   },
   "dependencies": {
-    "@graphql-markdown/formatters": "^1.5.0",
-    "@graphql-markdown/nuxt-theme": "^0.4.0",
-    "@graphql-markdown/printer-legacy": "^1.21.4",
+    "@graphql-markdown/formatters": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/formatters@daa5032",
+    "@graphql-markdown/nuxt-theme": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/nuxt-theme@daa5032",
+    "@graphql-markdown/printer-legacy": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/printer-legacy@daa5032",
     "@nuxt/content": "^3.17.0",
     "@nuxt/ui": "^4.13.3",
     "better-sqlite3": "^13.2.0",
@@ -28,8 +28,10 @@
   },
   "devDependencies": {
     "@argos-ci/playwright": "^8.2.0",
-    "@graphql-markdown/cli": "^1.4.0",
-    "@graphql-markdown/graphql": "^1.4.3",
+    "@graphql-markdown/changelog": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/changelog@daa5032",
+    "@graphql-markdown/cli": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/cli@daa5032",
+    "@graphql-markdown/diff-inspector": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff-inspector@daa5032",
+    "@graphql-markdown/graphql": "https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/graphql@daa5032",
     "@graphql-tools/url-loader": "^10.1.0",
     "@iconify-json/lucide": "^1.2.167",
     "@playwright/test": "^1.66.0",
