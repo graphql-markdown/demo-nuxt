@@ -1,4 +1,4 @@
-<!-- swizzled from @graphql-markdown/nuxt-theme@0.0.0-preview-daa5032 -->
+<!-- swizzled from @graphql-markdown/nuxt-theme@0.0.0-preview-f20f563 -->
 <!--
   Demo-only override of the theme's ApiSinglePageEntry: same entry, plus a
   "View as Markdown" link in the title row to the type's Markdown copy (see

@@ -19,16 +19,16 @@ minimumReleaseAgeExclude:
   - '@graphql-markdown/utils@1.14.0 || 1.14.4'
   - '@graphql-markdown/nuxt-theme@0.2.0 || 0.2.4 || 0.3.0 || 0.3.2'
 
-# Preview build of graphql-markdown PR #3997 (same package code as `main`):
+# Preview build of graphql-markdown `main` at f20f563:
 # every GraphQL-Markdown package comes from the same pkg.pr.new build.
 overrides:
-  '@graphql-markdown/core': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@daa5032'
-  '@graphql-markdown/diff': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@daa5032'
-  '@graphql-markdown/logger': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@daa5032'
-  '@graphql-markdown/helpers': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@daa5032'
-  '@graphql-markdown/telemetry': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@daa5032'
-  '@graphql-markdown/types': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@daa5032'
-  '@graphql-markdown/utils': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@daa5032'
+  '@graphql-markdown/core': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/core@f20f563'
+  '@graphql-markdown/diff': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/diff@f20f563'
+  '@graphql-markdown/logger': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/logger@f20f563'
+  '@graphql-markdown/helpers': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/helpers@f20f563'
+  '@graphql-markdown/telemetry': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/telemetry@f20f563'
+  '@graphql-markdown/types': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/types@f20f563'
+  '@graphql-markdown/utils': 'https://pkg.pr.new/graphql-markdown/graphql-markdown/@graphql-markdown/utils@f20f563'
 
 # Preview packages depend on each other through pkg.pr.new URLs.
 blockExoticSubdeps: false
