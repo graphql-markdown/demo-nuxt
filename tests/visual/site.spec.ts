@@ -179,9 +179,11 @@ test("changelog: sidebar link", async ({ page }) => {
   const link = nav.getByRole("link", { name: "Changelog" });
   await link.click();
   await expect(page).toHaveURL(/\/api-reference\/changelog$/);
-  // Not a role query: on small screens the slide-over stays open after the
-  // navigation (theme behaviour), which hides the page from assistive tech.
-  await expect(page.locator("h1", { hasText: "Schema changes" })).toBeVisible();
+  // The slide-over closes after the navigation, so the page is exposed to
+  // assistive tech again.
+  await expect(
+    page.getByRole("heading", { level: 1, name: "Schema changes" }),
+  ).toBeVisible();
 });
 
 // The badge tests name types changed by the newest entry: update them when a

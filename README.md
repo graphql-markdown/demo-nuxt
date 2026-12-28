@@ -54,10 +54,12 @@ This project itself contributes:
 
 `custom-mdx.mjs` follows the [Link entities in deprecation reasons](https://graphql-markdown.dev/docs/customize/hooks#link-entities-in-deprecation-reasons) recipe. It extends the theme formatter (`@graphql-markdown/nuxt-theme/formatter`) so that a schema type written as inline code in a deprecation reason links to its section. For example, `ProjectStatus` in the `Project.state` notice links to the `ProjectStatus` enum. The `@deprecatedType` notices are linked too.
 
-`generate-docs.ts` loads it with the `formatter` option of `createGenerateDocs`, as a URL relative to the file:
+`generate-docs.ts` loads it with the `formatter` option of `createGenerateDocs`, as a file path relative to the file. Core rejects `file:` URLs, so pass a path, not a URL:
 
 ```ts
-formatter: new URL("./custom-mdx.mjs", import.meta.url).href,
+import { fileURLToPath } from "node:url";
+
+formatter: fileURLToPath(new URL("./custom-mdx.mjs", import.meta.url)),
 ```
 
 The formatter imports `toLink` from `@graphql-markdown/printer-legacy`, so the demo declares that package as a dependency.
@@ -71,6 +73,8 @@ Each type is also published as plain Markdown at `/api-reference/<slug>.md`, and
 - `lib/reference-options.mjs` holds the schema, loaders, print options and decorators shared by `generate-docs.ts` and the `markdown` project, so both outputs have the same content.
 - `app/components/ApiSinglePageEntry.vue`, swizzled from the theme, adds a "View as Markdown" link to each type's title row. The guide adds the link with an `afterRenderTypeEntitiesHook` instead; with the theme, the title row is a better place and the pages stay unchanged.
 - The `copies` script generates the copies and copies `.markdown-copies/` into `public/` before the Nuxt build, because Nuxt only serves `public/` as-is.
+
+The copies include the changelog page too, at `/api-reference/changelog.md`.
 
 The schema is the [GraphQL-Markdown demo schema](https://raw.githubusercontent.com/graphql-markdown/graphql-markdown/main/tests/e2e/__data__/demo_schema.graphql), shared by all GraphQL-Markdown demos: a small workspace API that exercises the interesting cases: `@example`, `@exampleVariables`, and `@exampleResponse` on every operation, `@deprecatedType` on a superseded object, field-level `@deprecated`, a union, an interface, and a paginated connection.
 
@@ -132,12 +136,13 @@ All commands are run from the root of the project, from a terminal:
 | `pnpm run generate` | Regenerates the documentation and builds the static site to `./.output/public` (verifies cold-build works)                   |
 | `pnpm run copies`   | Renders the Markdown copies into `./.markdown-copies` and copies them into `./public` (run by `dev`, `build` and `generate`) |
 | `pnpm run preview`  | Serves the production build locally                                                                                          |
+| `pnpm run test:visual` | Runs the Playwright tests on desktop and mobile, after `pnpm run generate`                                                |
 
 Documentation is regenerated automatically when `generate-docs.ts` changes.
 
 ### Theme source
 
-This branch installs a preview build of GraphQL-Markdown from [pkg.pr.new](https://pkg.pr.new) (`daa5032`), to show features that are not released yet. The build is pinned in `package.json` and in the `overrides` of `pnpm-workspace.yaml`.
+This branch installs a preview build of GraphQL-Markdown from [pkg.pr.new](https://pkg.pr.new) (`f20f563`), to show features that are not released yet. The build is pinned in `package.json` and in the `overrides` of `pnpm-workspace.yaml`. `blockExoticSubdeps: false` in `pnpm-workspace.yaml` is needed only because the preview packages depend on each other by URL; remove it when going back to npm releases.
 
 On `main`, `@graphql-markdown/nuxt-theme` and the other `@graphql-markdown/*` packages come from the npm registry. pnpm holds back releases younger than its minimum release age. `minimumReleaseAgeExclude` in `pnpm-workspace.yaml` lists the exact GraphQL-Markdown versions the demo adopts as soon as they're published. Add the new versions there when bumping.
 
